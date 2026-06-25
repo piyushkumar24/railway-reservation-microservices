@@ -1,0 +1,111 @@
+server:
+  port:
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone:
+  instance:
+    hostname:
+
+spring:
+  application:
+    name:
+
+  cloud:
+    gateway:
+      # ── Global default filters ──
+      default-filters:
+        - name: Retry
+          args:
+            retries: 3
+            statuses: BAD_GATEWAY,SERVICE_UNAVAILABLE,GATEWAY_TIMEOUT
+            methods: GET
+            backoff:
+              firstBackoff: 500ms
+              maxBackoff: 2000ms
+              factor: 2
+
+      # ── Route definitions with lb:// for Eureka-based load balancing ──
+      routes:
+        - id: Train-Reservation
+          uri: lb://Train-Reservation
+          predicates:
+            - Path=/api/v1/orders/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: trainReservationCB
+                fallbackUri: forward:/fallback/train-reservation
+
+        - id: Train-Details
+          uri: lb://Train-Details
+          predicates:
+            - Path=/api/v1/search/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: trainDetailsCB
+                fallbackUri: forward:/fallback/train-details
+
+        - id: User-Service
+          uri: lb://UserService
+          predicates:
+            - Path=/api/v1/auth/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: userServiceCB
+                fallbackUri: forward:/fallback/user-service
+
+        - id: Payment-Gateway
+          uri: lb://Train-Payment-Gateway
+          predicates:
+            - Path=/api/v1/payment/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: paymentGatewayCB
+                fallbackUri: forward:/fallback/payment-gateway
+
+# ── Resilience4j Circuit Breaker Configuration ──
+resilience4j:
+  circuitbreaker:
+    configs:
+      default:
+        slidingWindowSize: 10
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10000
+        permittedNumberOfCallsInHalfOpenState: 3
+        slidingWindowType: COUNT_BASED
+        minimumNumberOfCalls: 5
+        automaticTransitionFromOpenToHalfOpenEnabled: true
+    instances:
+      trainReservationCB:
+        baseConfig: default
+      trainDetailsCB:
+        baseConfig: default
+      userServiceCB:
+        baseConfig: default
+      paymentGatewayCB:
+        baseConfig: default
+
+  timelimiter:
+    configs:
+      default:
+        timeoutDuration: 5s
+
+# ── Actuator endpoints for monitoring ──
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,circuitbreakers,metrics
+  endpoint:
+    health:
+      show-details: always
+  health:
+    circuitbreakers:
+      enabled: true
