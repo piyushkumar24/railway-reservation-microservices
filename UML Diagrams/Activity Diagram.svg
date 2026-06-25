@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="2597px" preserveAspectRatio="none" style="width:583px;height:2597px;background:#FEFEFE;" version="1.1" viewBox="0 0 583 2597" width="583px" zoomAndPan="magnify"><defs/><g><rect fill="#FEFEFE" height="26.2969" id="_title" style="stroke:none;stroke-width:1.0;" width="374" x="103.375" y="15"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="364" x="108.375" y="32.9951">Railway Reservation System - Activity Diagram</text><ellipse cx="272.5" cy="57.2969" fill="#222222" rx="10" ry="10" style="stroke:#222222;stroke-width:1.0;"/><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="159" x="193" y="87.2969"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="139" x="203" y="108.4355">User Visits Application</text><path d="M392.5,138.1172 L392.5,154.25 L372.5,158.25 L392.5,162.25 L392.5,178.3828 A0,0 0 0 0 392.5,178.3828 L566.5,178.3828 A0,0 0 0 0 566.5,178.3828 L566.5,148.1172 L556.5,138.1172 L392.5,138.1172 A0,0 0 0 0 392.5,138.1172 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M556.5,138.1172 L556.5,148.1172 L566.5,148.1172 L556.5,138.1172 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="66" x="398.5" y="155.1841">Port: 9001</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="153" x="398.5" y="170.3169">Routes to microservices</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="200" x="172.5" y="141.2656"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="180" x="182.5" y="162.4043">API Gateway Routes Request</text><line style="stroke:#666666;stroke-width:1.5;" x1="169" x2="379.5" y1="198.3828" y2="198.3828"/><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="157" x="90.5" y="218.3828"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="137" x="100.5" y="239.5215">Register New Account</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="186" x="76" y="272.3516"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="166" x="86" y="293.4902">Validate Email &amp; Password</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="175" x="81.5" y="326.3203"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="155" x="91.5" y="347.459">Create User in Database</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="146" x="96" y="380.2891"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="126" x="106" y="401.4277">Generate JWT Token</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="137" x="100.5" y="434.2578"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="117" x="110.5" y="455.3965">Return Auth Token</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="157" x="301" y="218.3828"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="137" x="311" y="239.5215">Login with Credentials</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="179" x="290" y="272.3516"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="159" x="300" y="293.4902">Validate User Credentials</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="159" x="300" y="326.3203"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="139" x="310" y="347.459">Query User Service DB</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="146" x="306.5" y="380.2891"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="126" x="316.5" y="401.4277">Generate JWT Token</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="137" x="311" y="434.2578"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="117" x="321" y="455.3965">Return Auth Token</text><line style="stroke:#666666;stroke-width:1.5;" x1="169" x2="379.5" y1="488.2266" y2="488.2266"/><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="142" x="201.5" y="508.2266"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="122" x="211.5" y="529.3652">User Authenticated</text><path d="M17,559.0469 L17,599.3125 A0,0 0 0 0 17,599.3125 L189,599.3125 A0,0 0 0 0 189,599.3125 L189,583.1797 L209,579.1797 L189,575.1797 L189,569.0469 L179,559.0469 L17,559.0469 A0,0 0 0 0 17,559.0469 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M179,559.0469 L179,569.0469 L189,569.0469 L179,559.0469 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="151" x="23" y="576.1138">User Service Port: 8081</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="126" x="23" y="591.2466">Validates JWT Token</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="127" x="209" y="562.1953"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="107" x="219" y="583.334">Search for Trains</text><path d="M369.5,616.1641 L369.5,632.2969 L349.5,636.2969 L369.5,640.2969 L369.5,656.4297 A0,0 0 0 0 369.5,656.4297 L520.5,656.4297 A0,0 0 0 0 520.5,656.4297 L520.5,626.1641 L510.5,616.1641 L369.5,616.1641 A0,0 0 0 0 369.5,616.1641 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M510.5,616.1641 L510.5,626.1641 L520.5,626.1641 L510.5,616.1641 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="130" x="375.5" y="633.231">Train Details Service</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="66" x="375.5" y="648.3638">Port: 8090</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="154" x="195.5" y="619.3125"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="134" x="205.5" y="640.4512">Request Train Details</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="156" x="194.5" y="676.4297"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="136" x="204.5" y="697.5684">Query Train Database</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="184" x="180.5" y="730.3984"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="164" x="190.5" y="751.5371">Apply Filters (Route, Date)</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="163" x="191" y="784.3672"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="143" x="201" y="805.5059">Return Available Trains</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="149" x="198" y="838.3359"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="129" x="208" y="859.4746">Display Train Results</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="148" x="198.5" y="892.3047"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="128" x="208.5" y="913.4434">Select Train &amp; Seats</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="163" x="191" y="946.2734"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="143" x="201" y="967.4121">Review Booking Details</text><path d="M10,997.0938 L10,1037.3594 A0,0 0 0 0 10,1037.3594 L192,1037.3594 A0,0 0 0 0 192,1037.3594 L192,1021.2266 L212,1017.2266 L192,1013.2266 L192,1007.0938 L182,997.0938 L10,997.0938 A0,0 0 0 0 10,997.0938 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M182,997.0938 L182,1007.0938 L192,1007.0938 L182,997.0938 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="161" x="16" y="1014.1606">Train Reservation Service</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="66" x="16" y="1029.2935">Port: 8091</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="121" x="212" y="1000.2422"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="101" x="222" y="1021.3809">Confirm Booking</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="159" x="193" y="1057.3594"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="139" x="203" y="1078.498">Check Seat Availability</text><polygon fill="#E6F3FF" points="226,1111.3281,319,1111.3281,331,1123.3281,319,1135.3281,226,1135.3281,214,1123.3281,226,1111.3281" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="93" x="226" y="1127.1362">Seats Available?</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="21" x="193" y="1120.7339">Yes</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="15" x="331" y="1120.7339">No</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="110" x="116.25" y="1145.3281"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="90" x="126.25" y="1166.4668">Reserve Seats</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="166" x="88.25" y="1199.2969"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="146" x="98.25" y="1220.4355">Update Train Database</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="164" x="89.25" y="1253.2656"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="144" x="99.25" y="1274.4043">Create Booking Record</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="199" x="274.25" y="1145.3281"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="179" x="284.25" y="1166.4668">Display "Seats Not Available"</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="162" x="292.75" y="1199.2969"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="142" x="302.75" y="1220.4355">Return to Train Search</text><ellipse cx="373.75" cy="1264.2656" fill="none" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;"/><ellipse cx="373.75" cy="1264.2656" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="149" x="198" y="1307.2344"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="129" x="208" y="1328.373">Generate Booking ID</text><path d="M353,1351.2031 L353,1374.9023 L333,1378.9023 L353,1382.9023 L353,1406.6016 A0,0 0 0 0 353,1406.6016 L541,1406.6016 A0,0 0 0 0 541,1406.6016 L541,1361.2031 L531,1351.2031 L353,1351.2031 A0,0 0 0 0 353,1351.2031 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M531,1351.2031 L531,1361.2031 L541,1361.2031 L531,1351.2031 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="167" x="359" y="1368.27">Payment Gateway Service</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="66" x="359" y="1383.4028">Port: 8083</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="359" y="1398.5356">Stripe Integration</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="121" x="212" y="1361.918"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="101" x="222" y="1383.0566">Initiate Payment</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="199" x="173" y="1426.6016"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="179" x="183" y="1447.7402">User Enters Payment Details</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="179" x="183" y="1480.5703"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="159" x="193" y="1501.709">Validate Card Information</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="190" x="177.5" y="1534.5391"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="170" x="187.5" y="1555.6777">Process Payment via Stripe</text><polygon fill="#E6F3FF" points="212,1588.5078,333,1588.5078,345,1600.5078,333,1612.5078,212,1612.5078,200,1600.5078,212,1588.5078" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="121" x="212" y="1604.3159">Payment Successful?</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="21" x="179" y="1597.9136">Yes</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="15" x="345" y="1597.9136">No</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="200" x="16.75" y="1622.5078"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="180" x="26.75" y="1643.6465">Record Payment Transaction</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="189" x="22.25" y="1676.4766"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="169" x="32.25" y="1697.6152">Update Payment Database</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="170" x="31.75" y="1730.4453"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="150" x="41.75" y="1751.584">Confirm Payment Status</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="146" x="355.25" y="1622.5078"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="126" x="365.25" y="1643.6465">Log Payment Failure</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="162" x="347.25" y="1676.4766"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="142" x="357.25" y="1697.6152">Send Error Notification</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="172" x="342.25" y="1730.4453"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="152" x="352.25" y="1751.584">Release Reserved Seats</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="159" x="348.75" y="1784.4141"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="139" x="358.75" y="1805.5527">Prompt Retry Payment</text><polygon fill="#E6F3FF" points="384.25,1838.3828,472.25,1838.3828,484.25,1850.3828,472.25,1862.3828,384.25,1862.3828,372.25,1850.3828,384.25,1838.3828" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="88" x="384.25" y="1854.1909">Retry Payment?</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="21" x="351.25" y="1847.7886">Yes</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="15" x="484.25" y="1847.7886">No</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="190" x="246.75" y="1872.3828"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="170" x="256.75" y="1893.5215">Process Payment via Stripe</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="116" x="456.75" y="1872.3828"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="96" x="466.75" y="1893.5215">Cancel Booking</text><ellipse cx="514.75" cy="1937.3516" fill="none" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;"/><ellipse cx="514.75" cy="1937.3516" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><polygon fill="#E6F3FF" points="272.5,1958.3516,284.5,1970.3516,272.5,1982.3516,260.5,1970.3516,272.5,1958.3516" style="stroke:#666666;stroke-width:0.5;"/><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="141" x="202" y="2002.3516"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="121" x="212" y="2023.4902">Payment Confirmed</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="132" x="206.5" y="2056.3203"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="112" x="216.5" y="2077.459">Generate E-Ticket</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="131" x="207" y="2110.2891"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="111" x="217" y="2131.4277">Create Ticket PDF</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="172" x="186.5" y="2164.2578"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="152" x="196.5" y="2185.3965">Send Confirmation Email</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="189" x="178" y="2218.2266"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="169" x="188" y="2239.3652">Update Reservation Status</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="201" x="172" y="2272.1953"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="181" x="182" y="2293.334">Display Booking Confirmation</text><path d="M36,2316.1641 L36,2416.9609 A0,0 0 0 0 36,2416.9609 L176,2416.9609 A0,0 0 0 0 176,2416.9609 L176,2370.5625 L196,2366.5625 L176,2362.5625 L176,2326.1641 L166,2316.1641 L36,2316.1641 A0,0 0 0 0 36,2316.1641 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M166,2316.1641 L166,2326.1641 L176,2326.1641 L166,2316.1641 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="103" x="42" y="2333.231">Booking Details:</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="96" x="42" y="2348.3638">- Train Number</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="119" x="42" y="2363.4966">- Passenger Name</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="46" x="42" y="2378.6294">- Seats</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="91" x="42" y="2393.7622">- Journey Date</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="91" x="42" y="2408.895">- PNR Number</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="153" x="196" y="2349.5781"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="133" x="206" y="2370.7168">Show E-Ticket Details</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="167" x="189" y="2436.9609"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="147" x="199" y="2458.0996">User Download E-Ticket</text><rect fill="#E6F3FF" height="33.9688" rx="12.5" ry="12.5" style="stroke:#666666;stroke-width:0.5;" width="133" x="206" y="2490.9297"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="113" x="216" y="2512.0684">Booking Complete</text><ellipse cx="272.5" cy="2555.8984" fill="none" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;"/><ellipse cx="272.5" cy="2555.8984" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="67.2969" y2="87.2969"/><polygon fill="#666666" points="268.5,77.2969,272.5,87.2969,276.5,77.2969,272.5,81.2969" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="121.2656" y2="141.2656"/><polygon fill="#666666" points="268.5,131.2656,272.5,141.2656,276.5,131.2656,272.5,135.2656" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="169" x2="169" y1="252.3516" y2="272.3516"/><polygon fill="#666666" points="165,262.3516,169,272.3516,173,262.3516,169,266.3516" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="169" x2="169" y1="306.3203" y2="326.3203"/><polygon fill="#666666" points="165,316.3203,169,326.3203,173,316.3203,169,320.3203" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="169" x2="169" y1="360.2891" y2="380.2891"/><polygon fill="#666666" points="165,370.2891,169,380.2891,173,370.2891,169,374.2891" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="169" x2="169" y1="414.2578" y2="434.2578"/><polygon fill="#666666" points="165,424.2578,169,434.2578,173,424.2578,169,428.2578" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="379.5" x2="379.5" y1="252.3516" y2="272.3516"/><polygon fill="#666666" points="375.5,262.3516,379.5,272.3516,383.5,262.3516,379.5,266.3516" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="379.5" x2="379.5" y1="306.3203" y2="326.3203"/><polygon fill="#666666" points="375.5,316.3203,379.5,326.3203,383.5,316.3203,379.5,320.3203" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="379.5" x2="379.5" y1="360.2891" y2="380.2891"/><polygon fill="#666666" points="375.5,370.2891,379.5,380.2891,383.5,370.2891,379.5,374.2891" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="379.5" x2="379.5" y1="414.2578" y2="434.2578"/><polygon fill="#666666" points="375.5,424.2578,379.5,434.2578,383.5,424.2578,379.5,428.2578" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="169" x2="169" y1="199.8828" y2="218.3828"/><polygon fill="#666666" points="165,208.3828,169,218.3828,173,208.3828,169,212.3828" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="379.5" x2="379.5" y1="199.8828" y2="218.3828"/><polygon fill="#666666" points="375.5,208.3828,379.5,218.3828,383.5,208.3828,379.5,212.3828" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="169" x2="169" y1="468.2266" y2="488.2266"/><polygon fill="#666666" points="165,478.2266,169,488.2266,173,478.2266,169,482.2266" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="379.5" x2="379.5" y1="468.2266" y2="488.2266"/><polygon fill="#666666" points="375.5,478.2266,379.5,488.2266,383.5,478.2266,379.5,482.2266" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="175.2344" y2="198.3828"/><polygon fill="#666666" points="268.5,188.3828,272.5,198.3828,276.5,188.3828,272.5,192.3828" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="489.7266" y2="508.2266"/><polygon fill="#666666" points="268.5,498.2266,272.5,508.2266,276.5,498.2266,272.5,502.2266" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="542.1953" y2="562.1953"/><polygon fill="#666666" points="268.5,552.1953,272.5,562.1953,276.5,552.1953,272.5,556.1953" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="596.1641" y2="619.3125"/><polygon fill="#666666" points="268.5,609.3125,272.5,619.3125,276.5,609.3125,272.5,613.3125" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="653.2813" y2="676.4297"/><polygon fill="#666666" points="268.5,666.4297,272.5,676.4297,276.5,666.4297,272.5,670.4297" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="710.3984" y2="730.3984"/><polygon fill="#666666" points="268.5,720.3984,272.5,730.3984,276.5,720.3984,272.5,724.3984" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="764.3672" y2="784.3672"/><polygon fill="#666666" points="268.5,774.3672,272.5,784.3672,276.5,774.3672,272.5,778.3672" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="818.3359" y2="838.3359"/><polygon fill="#666666" points="268.5,828.3359,272.5,838.3359,276.5,828.3359,272.5,832.3359" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="872.3047" y2="892.3047"/><polygon fill="#666666" points="268.5,882.3047,272.5,892.3047,276.5,882.3047,272.5,886.3047" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="926.2734" y2="946.2734"/><polygon fill="#666666" points="268.5,936.2734,272.5,946.2734,276.5,936.2734,272.5,940.2734" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="980.2422" y2="1000.2422"/><polygon fill="#666666" points="268.5,990.2422,272.5,1000.2422,276.5,990.2422,272.5,994.2422" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1034.2109" y2="1057.3594"/><polygon fill="#666666" points="268.5,1047.3594,272.5,1057.3594,276.5,1047.3594,272.5,1051.3594" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="171.25" x2="171.25" y1="1179.2969" y2="1199.2969"/><polygon fill="#666666" points="167.25,1189.2969,171.25,1199.2969,175.25,1189.2969,171.25,1193.2969" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="171.25" x2="171.25" y1="1233.2656" y2="1253.2656"/><polygon fill="#666666" points="167.25,1243.2656,171.25,1253.2656,175.25,1243.2656,171.25,1247.2656" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="373.75" x2="373.75" y1="1179.2969" y2="1199.2969"/><polygon fill="#666666" points="369.75,1189.2969,373.75,1199.2969,377.75,1189.2969,373.75,1193.2969" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="373.75" x2="373.75" y1="1233.2656" y2="1253.2656"/><polygon fill="#666666" points="369.75,1243.2656,373.75,1253.2656,377.75,1243.2656,373.75,1247.2656" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="214" x2="171.25" y1="1123.3281" y2="1123.3281"/><line style="stroke:#666666;stroke-width:1.0;" x1="171.25" x2="171.25" y1="1123.3281" y2="1145.3281"/><polygon fill="#666666" points="167.25,1135.3281,171.25,1145.3281,175.25,1135.3281,171.25,1139.3281" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="331" x2="373.75" y1="1123.3281" y2="1123.3281"/><line style="stroke:#666666;stroke-width:1.0;" x1="373.75" x2="373.75" y1="1123.3281" y2="1145.3281"/><polygon fill="#666666" points="369.75,1135.3281,373.75,1145.3281,377.75,1135.3281,373.75,1139.3281" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="171.25" x2="171.25" y1="1287.2344" y2="1292.2344"/><line style="stroke:#666666;stroke-width:1.0;" x1="171.25" x2="272.5" y1="1292.2344" y2="1292.2344"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1292.2344" y2="1307.2344"/><polygon fill="#666666" points="268.5,1297.2344,272.5,1307.2344,276.5,1297.2344,272.5,1301.2344" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1091.3281" y2="1111.3281"/><polygon fill="#666666" points="268.5,1101.3281,272.5,1111.3281,276.5,1101.3281,272.5,1105.3281" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1341.2031" y2="1361.918"/><polygon fill="#666666" points="268.5,1351.918,272.5,1361.918,276.5,1351.918,272.5,1355.918" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1395.8867" y2="1426.6016"/><polygon fill="#666666" points="268.5,1416.6016,272.5,1426.6016,276.5,1416.6016,272.5,1420.6016" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1460.5703" y2="1480.5703"/><polygon fill="#666666" points="268.5,1470.5703,272.5,1480.5703,276.5,1470.5703,272.5,1474.5703" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1514.5391" y2="1534.5391"/><polygon fill="#666666" points="268.5,1524.5391,272.5,1534.5391,276.5,1524.5391,272.5,1528.5391" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="116.75" x2="116.75" y1="1656.4766" y2="1676.4766"/><polygon fill="#666666" points="112.75,1666.4766,116.75,1676.4766,120.75,1666.4766,116.75,1670.4766" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="116.75" x2="116.75" y1="1710.4453" y2="1730.4453"/><polygon fill="#666666" points="112.75,1720.4453,116.75,1730.4453,120.75,1720.4453,116.75,1724.4453" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="428.25" x2="428.25" y1="1656.4766" y2="1676.4766"/><polygon fill="#666666" points="424.25,1666.4766,428.25,1676.4766,432.25,1666.4766,428.25,1670.4766" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="428.25" x2="428.25" y1="1710.4453" y2="1730.4453"/><polygon fill="#666666" points="424.25,1720.4453,428.25,1730.4453,432.25,1720.4453,428.25,1724.4453" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="428.25" x2="428.25" y1="1764.4141" y2="1784.4141"/><polygon fill="#666666" points="424.25,1774.4141,428.25,1784.4141,432.25,1774.4141,428.25,1778.4141" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="514.75" x2="514.75" y1="1906.3516" y2="1926.3516"/><polygon fill="#666666" points="510.75,1916.3516,514.75,1926.3516,518.75,1916.3516,514.75,1920.3516" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="372.25" x2="341.75" y1="1850.3828" y2="1850.3828"/><line style="stroke:#666666;stroke-width:1.0;" x1="341.75" x2="341.75" y1="1850.3828" y2="1872.3828"/><polygon fill="#666666" points="337.75,1862.3828,341.75,1872.3828,345.75,1862.3828,341.75,1866.3828" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="484.25" x2="514.75" y1="1850.3828" y2="1850.3828"/><line style="stroke:#666666;stroke-width:1.0;" x1="514.75" x2="514.75" y1="1850.3828" y2="1872.3828"/><polygon fill="#666666" points="510.75,1862.3828,514.75,1872.3828,518.75,1862.3828,514.75,1866.3828" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="341.75" x2="341.75" y1="1906.3516" y2="1970.3516"/><line style="stroke:#666666;stroke-width:1.0;" x1="341.75" x2="284.5" y1="1970.3516" y2="1970.3516"/><polygon fill="#666666" points="294.5,1966.3516,284.5,1970.3516,294.5,1974.3516,290.5,1970.3516" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="428.25" x2="428.25" y1="1818.3828" y2="1838.3828"/><polygon fill="#666666" points="424.25,1828.3828,428.25,1838.3828,432.25,1828.3828,428.25,1832.3828" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="200" x2="116.75" y1="1600.5078" y2="1600.5078"/><line style="stroke:#666666;stroke-width:1.0;" x1="116.75" x2="116.75" y1="1600.5078" y2="1622.5078"/><polygon fill="#666666" points="112.75,1612.5078,116.75,1622.5078,120.75,1612.5078,116.75,1616.5078" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="345" x2="428.25" y1="1600.5078" y2="1600.5078"/><line style="stroke:#666666;stroke-width:1.0;" x1="428.25" x2="428.25" y1="1600.5078" y2="1622.5078"/><polygon fill="#666666" points="424.25,1612.5078,428.25,1622.5078,432.25,1612.5078,428.25,1616.5078" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="116.75" x2="116.75" y1="1764.4141" y2="1970.3516"/><line style="stroke:#666666;stroke-width:1.0;" x1="116.75" x2="260.5" y1="1970.3516" y2="1970.3516"/><polygon fill="#666666" points="250.5,1966.3516,260.5,1970.3516,250.5,1974.3516,254.5,1970.3516" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1568.5078" y2="1588.5078"/><polygon fill="#666666" points="268.5,1578.5078,272.5,1588.5078,276.5,1578.5078,272.5,1582.5078" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="1982.3516" y2="2002.3516"/><polygon fill="#666666" points="268.5,1992.3516,272.5,2002.3516,276.5,1992.3516,272.5,1996.3516" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2036.3203" y2="2056.3203"/><polygon fill="#666666" points="268.5,2046.3203,272.5,2056.3203,276.5,2046.3203,272.5,2050.3203" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2090.2891" y2="2110.2891"/><polygon fill="#666666" points="268.5,2100.2891,272.5,2110.2891,276.5,2100.2891,272.5,2104.2891" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2144.2578" y2="2164.2578"/><polygon fill="#666666" points="268.5,2154.2578,272.5,2164.2578,276.5,2154.2578,272.5,2158.2578" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2198.2266" y2="2218.2266"/><polygon fill="#666666" points="268.5,2208.2266,272.5,2218.2266,276.5,2208.2266,272.5,2212.2266" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2252.1953" y2="2272.1953"/><polygon fill="#666666" points="268.5,2262.1953,272.5,2272.1953,276.5,2262.1953,272.5,2266.1953" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2306.1641" y2="2349.5781"/><polygon fill="#666666" points="268.5,2339.5781,272.5,2349.5781,276.5,2339.5781,272.5,2343.5781" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2383.5469" y2="2436.9609"/><polygon fill="#666666" points="268.5,2426.9609,272.5,2436.9609,276.5,2426.9609,272.5,2430.9609" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2470.9297" y2="2490.9297"/><polygon fill="#666666" points="268.5,2480.9297,272.5,2490.9297,276.5,2480.9297,272.5,2484.9297" style="stroke:#666666;stroke-width:1.0;"/><line style="stroke:#666666;stroke-width:1.0;" x1="272.5" x2="272.5" y1="2524.8984" y2="2544.8984"/><polygon fill="#666666" points="268.5,2534.8984,272.5,2544.8984,276.5,2534.8984,272.5,2538.8984" style="stroke:#666666;stroke-width:1.0;"/><rect fill="#FEFEFE" height="16.2969" id="_caption" style="stroke:none;stroke-width:1.0;" width="506" x="37.375" y="2566.8984"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="506" x="37.375" y="2579.8936">Main Flow: User Registration → Search → Book → Payment → Confirmation</text><!--MD5=[3fa702fd594e342f58d7d66b150dacca]
+@startuml
+skinparam linetype ortho
+skinparam backgroundColor #FEFEFE
+skinparam ActivityBorderColor #666666
+skinparam ActivityBackgroundColor #E6F3FF
+skinparam ArrowColor #666666
+
+title Railway Reservation System - Activity Diagram
+caption Main Flow: User Registration → Search → Book → Payment → Confirmation
+
+start
+
+:User Visits Application;
+
+:API Gateway Routes Request;
+note right
+  Port: 9001
+  Routes to microservices
+end note
+
+' User Registration & Login Flow
+split
+  :Register New Account;
+  :Validate Email & Password;
+  :Create User in Database;
+  :Generate JWT Token;
+  :Return Auth Token;
+  
+split again
+  :Login with Credentials;
+  :Validate User Credentials;
+  :Query User Service DB;
+  :Generate JWT Token;
+  :Return Auth Token;
+end split
+
+:User Authenticated;
+
+' Train Search Flow
+:Search for Trains;
+note left
+  User Service Port: 8081
+  Validates JWT Token
+end note
+
+:Request Train Details;
+note right
+  Train Details Service
+  Port: 8090
+end note
+
+:Query Train Database;
+
+:Apply Filters (Route, Date);
+
+:Return Available Trains;
+
+:Display Train Results;
+
+' Seat Selection & Booking Flow
+:Select Train & Seats;
+
+:Review Booking Details;
+
+:Confirm Booking;
+note left
+  Train Reservation Service
+  Port: 8091
+end note
+
+:Check Seat Availability;
+
+if (Seats Available?) then (Yes)
+  :Reserve Seats;
+  :Update Train Database;
+  :Create Booking Record;
+else (No)
+  :Display "Seats Not Available";
+  :Return to Train Search;
+  stop
+endif
+
+:Generate Booking ID;
+
+' Payment Processing Flow
+:Initiate Payment;
+note right
+  Payment Gateway Service
+  Port: 8083
+  Stripe Integration
+end note
+
+:User Enters Payment Details;
+
+:Validate Card Information;
+
+:Process Payment via Stripe;
+
+if (Payment Successful?) then (Yes)
+  :Record Payment Transaction;
+  :Update Payment Database;
+  :Confirm Payment Status;
+  
+else (No)
+  :Log Payment Failure;
+  :Send Error Notification;
+  :Release Reserved Seats;
+  :Prompt Retry Payment;
+  
+  if (Retry Payment?) then (Yes)
+    :Process Payment via Stripe;
+  else (No)
+    :Cancel Booking;
+    stop
+  endif
+endif
+
+:Payment Confirmed;
+
+' Confirmation & E-Ticket Flow
+:Generate E-Ticket;
+
+:Create Ticket PDF;
+
+:Send Confirmation Email;
+
+:Update Reservation Status;
+
+:Display Booking Confirmation;
+
+:Show E-Ticket Details;
+note left
+  Booking Details:
+  - Train Number
+  - Passenger Name
+  - Seats
+  - Journey Date
+  - PNR Number
+end note
+
+:User Download E-Ticket;
+
+:Booking Complete;
+
+stop
+@enduml
+
+@startuml
+skinparam linetype ortho
+skinparam backgroundColor #FEFEFE
+skinparam ActivityBorderColor #666666
+skinparam ActivityBackgroundColor #E6F3FF
+skinparam ArrowColor #666666
+
+title Railway Reservation System - Activity Diagram
+caption Main Flow: User Registration → Search → Book → Payment → Confirmation
+
+start
+
+:User Visits Application;
+
+:API Gateway Routes Request;
+note right
+  Port: 9001
+  Routes to microservices
+end note
+
+split
+  :Register New Account;
+  :Validate Email & Password;
+  :Create User in Database;
+  :Generate JWT Token;
+  :Return Auth Token;
+  
+split again
+  :Login with Credentials;
+  :Validate User Credentials;
+  :Query User Service DB;
+  :Generate JWT Token;
+  :Return Auth Token;
+end split
+
+:User Authenticated;
+
+:Search for Trains;
+note left
+  User Service Port: 8081
+  Validates JWT Token
+end note
+
+:Request Train Details;
+note right
+  Train Details Service
+  Port: 8090
+end note
+
+:Query Train Database;
+
+:Apply Filters (Route, Date);
+
+:Return Available Trains;
+
+:Display Train Results;
+
+:Select Train & Seats;
+
+:Review Booking Details;
+
+:Confirm Booking;
+note left
+  Train Reservation Service
+  Port: 8091
+end note
+
+:Check Seat Availability;
+
+if (Seats Available?) then (Yes)
+  :Reserve Seats;
+  :Update Train Database;
+  :Create Booking Record;
+else (No)
+  :Display "Seats Not Available";
+  :Return to Train Search;
+  stop
+endif
+
+:Generate Booking ID;
+
+:Initiate Payment;
+note right
+  Payment Gateway Service
+  Port: 8083
+  Stripe Integration
+end note
+
+:User Enters Payment Details;
+
+:Validate Card Information;
+
+:Process Payment via Stripe;
+
+if (Payment Successful?) then (Yes)
+  :Record Payment Transaction;
+  :Update Payment Database;
+  :Confirm Payment Status;
+  
+else (No)
+  :Log Payment Failure;
+  :Send Error Notification;
+  :Release Reserved Seats;
+  :Prompt Retry Payment;
+  
+  if (Retry Payment?) then (Yes)
+    :Process Payment via Stripe;
+  else (No)
+    :Cancel Booking;
+    stop
+  endif
+endif
+
+:Payment Confirmed;
+
+:Generate E-Ticket;
+
+:Create Ticket PDF;
+
+:Send Confirmation Email;
+
+:Update Reservation Status;
+
+:Display Booking Confirmation;
+
+:Show E-Ticket Details;
+note left
+  Booking Details:
+  - Train Number
+  - Passenger Name
+  - Seats
+  - Journey Date
+  - PNR Number
+end note
+
+:User Download E-Ticket;
+
+:Booking Complete;
+
+stop
+@enduml
+
+PlantUML version 1.2022.7(Mon Aug 22 17:01:30 UTC 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

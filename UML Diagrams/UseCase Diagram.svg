@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="308px" preserveAspectRatio="none" style="width:5717px;height:308px;background:#FEFEFE;" version="1.1" viewBox="0 0 5717 308" width="5717px" zoomAndPan="magnify"><defs/><g><rect fill="#FEFEFE" height="26.2969" id="_title" style="stroke:none;stroke-width:1.0;" width="390" x="2656.75" y="5"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="380" x="2661.75" y="22.9951">Railway Reservation System - Use Case Diagram</text><!--MD5=[2ddaf82091d9bacf40c66e3f14f01bdb]
+cluster User Service\n[Port: 8081]--><g id="cluster_User Service\n[Port: 8081]"><path d="M2846.5,148.8628 L2948.5,148.8628 A3.75,3.75 0 0 1 2951,151.3628 L2958,187.4565 L3813.5,187.4565 A2.5,2.5 0 0 1 3816,189.9565 L3816,251.3628 A2.5,2.5 0 0 1 3813.5,253.8628 L2846.5,253.8628 A2.5,2.5 0 0 1 2844,251.3628 L2844,151.3628 A2.5,2.5 0 0 1 2846.5,148.8628 " fill="#FFE6E6" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="2844" x2="2958" y1="187.4565" y2="187.4565"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="101" x="2848" y="163.8579">User Service</text><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="96" x="2850.5" y="180.1548">[Port: 8081]</text></g><!--MD5=[24c7aa3c3a5098879dddbf7689ae2c89]
+cluster Train Details\n[Port: 8090]--><g id="cluster_Train Details\n[Port: 8090]"><path d="M1006.5,147.8628 L1105.5,147.8628 A3.75,3.75 0 0 1 1108,150.3628 L1115,186.4565 L1953.5,186.4565 A2.5,2.5 0 0 1 1956,188.9565 L1956,252.3628 A2.5,2.5 0 0 1 1953.5,254.8628 L1006.5,254.8628 A2.5,2.5 0 0 1 1004,252.3628 L1004,150.3628 A2.5,2.5 0 0 1 1006.5,147.8628 " fill="#E6FFE6" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="1004" x2="1115" y1="186.4565" y2="186.4565"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="98" x="1008" y="162.8579">Train Details</text><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="96" x="1009" y="179.1548">[Port: 8090]</text></g><!--MD5=[ad8f927efafb189ae0432d50ce3cdb8e]
+cluster Train Reservation\n[Port: 8091]--><g id="cluster_Train Reservation\n[Port: 8091]"><path d="M8.5,147.3628 L148.5,147.3628 A3.75,3.75 0 0 1 151,149.8628 L158,185.9565 L977.5,185.9565 A2.5,2.5 0 0 1 980,188.4565 L980,252.8628 A2.5,2.5 0 0 1 977.5,255.3628 L8.5,255.3628 A2.5,2.5 0 0 1 6,252.8628 L6,149.8628 A2.5,2.5 0 0 1 8.5,147.3628 " fill="#FFF9E6" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="6" x2="158" y1="185.9565" y2="185.9565"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="139" x="10" y="162.3579">Train Reservation</text><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="96" x="31.5" y="178.6548">[Port: 8091]</text></g><!--MD5=[2646f74b344cfb98047fa60319a1663a]
+cluster Payment Gateway\n[Port: 8083]--><g id="cluster_Payment Gateway\n[Port: 8083]"><path d="M1982.5,145.8628 L2125.5,145.8628 A3.75,3.75 0 0 1 2128,148.3628 L2135,184.4565 L2817.5,184.4565 A2.5,2.5 0 0 1 2820,186.9565 L2820,254.3628 A2.5,2.5 0 0 1 2817.5,256.8628 L1982.5,256.8628 A2.5,2.5 0 0 1 1980,254.3628 L1980,148.3628 A2.5,2.5 0 0 1 1982.5,145.8628 " fill="#F0E6FF" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="1980" x2="2135" y1="184.4565" y2="184.4565"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="142" x="1984" y="160.8579">Payment Gateway</text><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="96" x="2007" y="177.1548">[Port: 8083]</text></g><!--MD5=[0f38c7195d2a426022f058f3cce11550]
+cluster Admin Operations--><g id="cluster_Admin Operations"><path d="M4552.5,164.8628 L4694.5,164.8628 A3.75,3.75 0 0 1 4697,167.3628 L4704,187.1597 L5479.5,187.1597 A2.5,2.5 0 0 1 5482,189.6597 L5482,251.3628 A2.5,2.5 0 0 1 5479.5,253.8628 L4552.5,253.8628 A2.5,2.5 0 0 1 4550,251.3628 L4550,167.3628 A2.5,2.5 0 0 1 4552.5,164.8628 " fill="#FFE6F3" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="4550" x2="4704" y1="187.1597" y2="187.1597"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="141" x="4554" y="179.8579">Admin Operations</text></g><g id="elem_UC1"><ellipse cx="3409.1963" cy="218.802" fill="#E6F3FF" rx="80.1963" ry="18.4393" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="3348.1039" y="222.1607">Register Account</text></g><g id="elem_UC2"><ellipse cx="3562.2231" cy="218.9113" fill="#E6F3FF" rx="37.7231" ry="14.5485" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="37" x="3542.1116" y="222.294">Login</text></g><g id="elem_UC3"><ellipse cx="3229.2353" cy="218.7099" fill="#E6F3FF" rx="64.7353" ry="15.3471" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="78" x="3187.2353" y="222.4574">View Profile</text></g><g id="elem_UC4"><ellipse cx="3058.1781" cy="218.9984" fill="#E6F3FF" rx="71.1781" ry="16.6356" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="96" x="3007.1781" y="222.746">Update Profile</text></g><g id="elem_UC5"><ellipse cx="3717.212" cy="218.8052" fill="#E6F3FF" rx="82.712" ry="18.9424" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="125" x="3654.0208" y="221.8843">Change Password</text></g><g id="elem_UC6"><ellipse cx="2905.8836" cy="219.0106" fill="#E6F3FF" rx="45.8836" ry="14.6478" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="48" x="2878.8836" y="222.7582">Logout</text></g><g id="elem_UC7"><ellipse cx="1868.9333" cy="218.8495" fill="#E6F3FF" rx="70.4333" ry="16.4867" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94" x="1818.9333" y="222.597">Search Trains</text></g><g id="elem_UC8"><ellipse cx="1108.7915" cy="219.0211" fill="#E6F3FF" rx="88.7915" ry="20.1583" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="139" x="1039.2915" y="221.8678">View Train Schedule</text></g><g id="elem_UC9"><ellipse cx="1674.8518" cy="218.9331" fill="#E6F3FF" rx="88.3518" ry="20.0704" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="138" x="1605.8518" y="221.7798">View Available Seats</text></g><g id="elem_UC10"><ellipse cx="1478.8073" cy="218.7243" fill="#E6F3FF" rx="72.3073" ry="16.8615" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="99" x="1426.3073" y="222.4718">Filter by Route</text></g><g id="elem_UC11"><ellipse cx="1301.964" cy="219.0556" fill="#E6F3FF" rx="68.964" ry="16.1928" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="90" x="1253.964" y="222.8032">Filter by Date</text></g><g id="elem_UC12"><ellipse cx="506.113" cy="218.9854" fill="#E6F3FF" rx="66.113" ry="15.6226" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="82" x="462.113" y="222.733">Book Ticket</text></g><g id="elem_UC13"><ellipse cx="112.9996" cy="218.9627" fill="#E6F3FF" rx="90.9996" ry="20.5999" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="144" x="40.9996" y="221.8094">View Booking History</text></g><g id="elem_UC14"><ellipse cx="887.7754" cy="218.9179" fill="#E6F3FF" rx="75.7754" ry="17.5551" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="830.7754" y="222.6654">Cancel Booking</text></g><g id="elem_UC15"><ellipse cx="691.8592" cy="218.7346" fill="#E6F3FF" rx="84.8592" ry="19.3718" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="130" x="626.8592" y="221.5813">Modify Reservation</text></g><g id="elem_UC16"><ellipse cx="322.212" cy="218.8052" fill="#E6F3FF" rx="82.712" ry="18.9424" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="125" x="259.0208" y="221.8843">Generate E-Ticket</text></g><g id="elem_UC17"><ellipse cx="2528.1107" cy="218.8849" fill="#E6F3FF" rx="80.6107" ry="18.5221" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="120" x="2466.6726" y="222.1976">Process Payment</text></g><g id="elem_UC18"><ellipse cx="2723.7839" cy="218.7196" fill="#E6F3FF" rx="79.7839" ry="18.3568" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="118" x="2663.0356" y="222.1241">Validate Payment</text></g><g id="elem_UC19"><ellipse cx="2087.8318" cy="218.7292" fill="#E6F3FF" rx="92.3318" ry="20.8664" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="147" x="2014.3318" y="221.5758">View Payment History</text></g><g id="elem_UC20"><ellipse cx="2314.1147" cy="218.9857" fill="#E6F3FF" rx="98.6147" ry="22.1229" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="161" x="2233.6147" y="221.8324">Handle Payment Failure</text></g><g id="elem_UC21"><ellipse cx="5393.0678" cy="218.8764" fill="#E6F3FF" rx="73.0678" ry="17.0136" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101" x="5339.5678" y="222.6239">Manage Trains</text></g><g id="elem_UC22"><ellipse cx="5205.1963" cy="218.802" fill="#E6F3FF" rx="80.1963" ry="18.4393" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="119" x="5144.1039" y="222.1607">Update Schedule</text></g><g id="elem_UC23"><ellipse cx="5018.8049" cy="218.9238" fill="#E6F3FF" rx="70.8049" ry="16.561" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="95" x="4968.3049" y="222.6713">View User List</text></g><g id="elem_UC24"><ellipse cx="4840.0678" cy="218.8764" fill="#E6F3FF" rx="73.0678" ry="17.0136" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101" x="4786.5678" y="222.6239">View Bookings</text></g><g id="elem_UC25"><ellipse cx="4648.788" cy="218.7204" fill="#E6F3FF" rx="82.288" ry="18.8576" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="4585.9505" y="221.8466">Generate Reports</text></g><!--MD5=[84f523717af6e8d2138a234b4d988942]
+entity Passenger--><g id="elem_Passenger"><ellipse cx="1979" cy="62.3628" fill="#F1F1F1" rx="8" ry="8" style="stroke:#666666;stroke-width:0.5;"/><path d="M1979,70.3628 L1979,97.3628 M1966,78.3628 L1992,78.3628 M1979,97.3628 L1966,112.3628 M1979,97.3628 L1992,112.3628 " fill="none" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74" x="1942" y="126.8579">Passenger</text></g><!--MD5=[97ab183161fd5d1db7fba7485cf76add]
+entity Admin--><g id="elem_Admin"><ellipse cx="5019" cy="62.3628" fill="#F1F1F1" rx="8" ry="8" style="stroke:#666666;stroke-width:0.5;"/><path d="M5019,70.3628 L5019,97.3628 M5006,78.3628 L5032,78.3628 M5019,97.3628 L5006,112.3628 M5019,97.3628 L5032,112.3628 " fill="none" style="stroke:#666666;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="91" x="4973.5" y="126.8579">Administrator</text></g><g id="elem_GMN802"><path d="M3835,198.8628 L3835,239.1284 L4059,239.1284 L4059,208.8628 L4049,198.8628 L3835,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M4049,198.8628 L4049,208.8628 L4059,208.8628 L4049,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="203" x="3841" y="215.9297">Passenger creates new account</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="143" x="3841" y="231.0625">with email &amp; password</text></g><g id="elem_GMN805"><path d="M4094.5,198.8628 L4094.5,239.1284 L4291.5,239.1284 L4291.5,208.8628 L4281.5,198.8628 L4094.5,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M4281.5,198.8628 L4281.5,208.8628 L4291.5,208.8628 L4281.5,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="176" x="4100.5" y="215.9297">Core use case: Select train,</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="173" x="4100.5" y="231.0625">seats, and confirm booking</text></g><g id="elem_GMN808"><path d="M4327,198.8628 L4327,239.1284 L4531,239.1284 L4531,208.8628 L4521,198.8628 L4327,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M4521,198.8628 L4521,208.8628 L4531,208.8628 L4521,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="125" x="4333" y="215.9297">Payment via Stripe:</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="183" x="4333" y="231.0625">Card validation &amp; processing</text></g><g id="elem_GMN811"><path d="M5501.5,198.8628 L5501.5,214.8628 L5466,218.8628 L5501.5,222.8628 L5501.5,239.1284 A0,0 0 0 0 5501.5,239.1284 L5710.5,239.1284 A0,0 0 0 0 5710.5,239.1284 L5710.5,208.8628 L5700.5,198.8628 L5501.5,198.8628 A0,0 0 0 0 5501.5,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M5700.5,198.8628 L5700.5,208.8628 L5710.5,208.8628 L5700.5,198.8628 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="188" x="5507.5" y="215.9297">Admin: Add/Edit/Delete trains</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="175" x="5507.5" y="231.0625">Update routes &amp; schedules</text></g><!--MD5=[cc852fdcd1977c6220260d5a0248375a]
+link Passenger to UC1--><g id="link_Passenger_UC1"><path d="M2016.15,72.8628 C2240.88,72.8628 3409,72.8628 3409,72.8628 C3409,72.8628 3409,195.0728 3409,195.0728 " fill="none" id="Passenger-to-UC1" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="3409,200.0728,3413,191.0728,3409,195.0728,3405,191.0728,3409,200.0728" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="52" x="2720.68" y="68.9297">Register</text></g><!--MD5=[3d82f8050eaa0b9681bb4026d3b36182]
+link Passenger to UC2--><g id="link_Passenger_UC2"><path d="M2016.18,66.8628 C2254.89,66.8628 3562,66.8628 3562,66.8628 C3562,66.8628 3562,199.2928 3562,199.2928 " fill="none" id="Passenger-to-UC2" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="3562,204.2928,3566,195.2928,3562,199.2928,3558,195.2928,3562,204.2928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="34" x="2820.3" y="62.9297">Login</text></g><!--MD5=[e504f0d88a7af18fd6404f36c85fb5b4]
+link Passenger to UC3--><g id="link_Passenger_UC3"><path d="M2016.07,79.8628 C2223.3,79.8628 3229,79.8628 3229,79.8628 C3229,79.8628 3229,198.1928 3229,198.1928 " fill="none" id="Passenger-to-UC3" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="3229,203.1928,3233,194.1928,3229,198.1928,3225,194.1928,3229,203.1928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="29" x="2651.7" y="75.9297">View</text></g><!--MD5=[5bbeb977ed17d11429b2aa0e8f9258d7]
+link Passenger to UC4--><g id="link_Passenger_UC4"><path d="M2016.14,85.8628 C2205.87,85.8628 3058,85.8628 3058,85.8628 C3058,85.8628 3058,197.2828 3058,197.2828 " fill="none" id="Passenger-to-UC4" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="3058,202.2828,3062,193.2828,3058,197.2828,3054,193.2828,3058,202.2828" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="47" x="2544.78" y="81.9297">Update</text></g><!--MD5=[daaa3f21bd8e583b6dd75bf14cd61bd9]
+link Passenger to UC5--><g id="link_Passenger_UC5"><path d="M2016.1,60.8628 C2267.98,60.8628 3717,60.8628 3717,60.8628 C3717,60.8628 3717,194.8028 3717,194.8028 " fill="none" id="Passenger-to-UC5" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="3717,199.8028,3721,190.8028,3717,194.8028,3713,190.8028,3717,199.8028" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="49" x="2883.52" y="56.9297">Change</text></g><!--MD5=[cdd42d97470760d615522eba6d5b886f]
+link Passenger to UC6--><g id="link_Passenger_UC6"><path d="M2016.2,91.8628 C2189.12,91.8628 2906,91.8628 2906,91.8628 C2906,91.8628 2906,199.2928 2906,199.2928 " fill="none" id="Passenger-to-UC6" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="2906,204.2928,2910,195.2928,2906,199.2928,2902,195.2928,2906,204.2928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="44" x="2469.82" y="87.9297">Logout</text></g><!--MD5=[d9ded3a0d94c4d2f8bacdc7390d19890]
+link Passenger to UC7--><g id="link_Passenger_UC7"><path d="M1968.75,129.9628 C1968.75,167.3728 1968.75,218.8628 1968.75,218.8628 C1968.75,218.8628 1944.63,218.8628 1944.63,218.8628 " fill="none" id="Passenger-to-UC7" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="1939.63,218.8628,1948.63,222.8628,1944.63,218.8628,1948.63,214.8628,1939.63,218.8628" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="45" x="1922.75" y="182.5397">Search</text></g><!--MD5=[a160861d942db840d57ddcd3d98e5e05]
+link Passenger to UC8--><g id="link_Passenger_UC8"><path d="M1941.9,99.8628 C1775.84,99.8628 1109,99.8628 1109,99.8628 C1109,99.8628 1109,193.6728 1109,193.6728 " fill="none" id="Passenger-to-UC8" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="1109,198.6728,1113,189.6728,1109,193.6728,1105,189.6728,1109,198.6728" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="29" x="1448.54" y="95.9297">View</text></g><!--MD5=[1d438fc49ade43725ded94db87234573]
+link Passenger to UC9--><g id="link_Passenger_UC9"><path d="M1941.72,122.8628 C1860.55,122.8628 1675,122.8628 1675,122.8628 C1675,122.8628 1675,193.5028 1675,193.5028 " fill="none" id="Passenger-to-UC9" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="1675,198.5028,1679,189.5028,1675,193.5028,1671,189.5028,1675,198.5028" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="39" x="1733.04" y="118.9297">Check</text></g><!--MD5=[e1932e9e31a69a307e3ed260c0aa56e1]
+link Passenger to UC10--><g id="link_Passenger_UC10"><path d="M1941.83,114.8628 C1825.95,114.8628 1479,114.8628 1479,114.8628 C1479,114.8628 1479,196.6928 1479,196.6928 " fill="none" id="Passenger-to-UC10" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="1479,201.6928,1483,192.6928,1479,196.6928,1475,192.6928,1479,201.6928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="31" x="1637.5" y="110.9297">Filter</text></g><!--MD5=[f9e1bffee1d6c7e6d062d8226f6c54b7]
+link Passenger to UC11--><g id="link_Passenger_UC11"><path d="M1941.64,107.8628 C1799.71,107.8628 1302,107.8628 1302,107.8628 C1302,107.8628 1302,197.4828 1302,197.4828 " fill="none" id="Passenger-to-UC11" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="1302,202.4828,1306,193.4828,1302,197.4828,1298,193.4828,1302,202.4828" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="31" x="1545.01" y="103.9297">Filter</text></g><!--MD5=[272a923d7e2c0f16832d69b80e6c9f40]
+link Passenger to UC12--><g id="link_Passenger_UC12"><path d="M1941.85,76.8628 C1713.15,76.8628 506,76.8628 506,76.8628 C506,76.8628 506,198.1228 506,198.1228 " fill="none" id="Passenger-to-UC12" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="506,203.1228,510,194.1228,506,198.1228,502,194.1228,506,203.1228" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="32" x="1130.3" y="72.9297">Book</text></g><!--MD5=[f096b13d50555938a39b75bd8ca57e7f]
+link Passenger to UC13--><g id="link_Passenger_UC13"><path d="M1941.97,61.8628 C1677.25,61.8628 82.67,61.8628 82.67,61.8628 C82.67,61.8628 82.67,194.2928 82.67,194.2928 " fill="none" id="Passenger-to-UC13" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="82.67,199.2928,86.67,190.2928,82.67,194.2928,78.67,190.2928,82.67,199.2928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="29" x="916.1" y="57.9297">View</text></g><!--MD5=[24c87d48705b1813b46177ce1174173b]
+link Passenger to UC14--><g id="link_Passenger_UC14"><path d="M1941.76,91.8628 C1750.55,91.8628 888,91.8628 888,91.8628 C888,91.8628 888,196.2028 888,196.2028 " fill="none" id="Passenger-to-UC14" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="888,201.2028,892,192.2028,888,196.2028,884,192.2028,888,201.2028" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="43" x="1318.71" y="87.9297">Cancel</text></g><!--MD5=[011b636cef378bacf22c1d91b94553e0]
+link Passenger to UC15--><g id="link_Passenger_UC15"><path d="M1941.87,84.8628 C1730.85,84.8628 692,84.8628 692,84.8628 C692,84.8628 692,194.0928 692,194.0928 " fill="none" id="Passenger-to-UC15" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="692,199.0928,696,190.0928,692,194.0928,688,190.0928,692,199.0928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="41" x="1220.32" y="80.9297">Modify</text></g><!--MD5=[ddacf9821271afa4e670ac8a54c6447e]
+link Passenger to UC16--><g id="link_Passenger_UC16"><path d="M1941.67,69.8628 C1696.11,69.8628 322,69.8628 322,69.8628 C322,69.8628 322,194.6928 322,194.6928 " fill="none" id="Passenger-to-UC16" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="322,199.6928,326,190.6928,322,194.6928,318,190.6928,322,199.6928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="62" x="1006.42" y="65.9297">Download</text></g><!--MD5=[edb8227064ee8a3313a5a3df22d07a48]
+link Passenger to UC17--><g id="link_Passenger_UC17"><path d="M2016.3,104.8628 C2139.87,104.8628 2528,104.8628 2528,104.8628 C2528,104.8628 2528,195.2928 2528,195.2928 " fill="none" id="Passenger-to-UC17" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="2528,200.2928,2532,191.2928,2528,195.2928,2524,191.2928,2528,200.2928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23" x="2293.37" y="100.9297">Pay</text></g><!--MD5=[40e251012b5dea50226ffe198c781350]
+link Passenger to UC18--><g id="link_Passenger_UC18"><path d="M2016.2,98.8628 C2166.9,98.8628 2724,98.8628 2724,98.8628 C2724,98.8628 2724,195.1128 2724,195.1128 " fill="none" id="Passenger-to-UC18" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="2724,200.1128,2728,191.1128,2724,195.1128,2720,191.1128,2724,200.1128" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="50" x="2367.22" y="94.9297">Confirm</text></g><!--MD5=[78d998c9c747bbcf6c4f102e83697fed]
+link Passenger to UC19--><g id="link_Passenger_UC19"><path d="M2009.17,129.9628 C2009.17,129.9628 2009.17,202.8228 2009.17,202.8228 " fill="none" id="Passenger-to-UC19" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="2009.17,207.8228,2013.17,198.8228,2009.17,202.8228,2005.17,198.8228,2009.17,207.8228" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="39" x="1969.17" y="162.4597">Check</text></g><!--MD5=[a24631922b761507ac85b990f3e97ff2]
+link Passenger to UC20--><g id="link_Passenger_UC20"><path d="M2016.13,117.8628 C2103.35,117.8628 2314,117.8628 2314,117.8628 C2314,117.8628 2314,191.4428 2314,191.4428 " fill="none" id="Passenger-to-UC20" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="2314,196.4428,2318,187.4428,2314,191.4428,2310,187.4428,2314,196.4428" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="33" x="2167.86" y="113.9297">Retry</text></g><!--MD5=[256fe81c3988f11c3ca7a5c193097a3a]
+link Admin to UC21--><g id="link_Admin_UC21"><path d="M5064.86,79.8628 C5164.73,79.8628 5393,79.8628 5393,79.8628 C5393,79.8628 5393,196.8228 5393,196.8228 " fill="none" id="Admin-to-UC21" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="5393,201.8228,5397,192.8228,5393,196.8228,5389,192.8228,5393,201.8228" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="51" x="5235.41" y="75.9297">Manage</text></g><!--MD5=[3c250e192ac4f2b7761390c9fa9d2e7d]
+link Admin to UC22--><g id="link_Admin_UC22"><path d="M5064.5,104.8628 C5119.57,104.8628 5205,104.8628 5205,104.8628 C5205,104.8628 5205,195.2928 5205,195.2928 " fill="none" id="Admin-to-UC22" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="5205,200.2928,5209,191.2928,5205,195.2928,5201,191.2928,5205,200.2928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="47" x="5131.97" y="100.9297">Update</text></g><!--MD5=[12eb9fcabe92c5c7cf29c45b9c6f146c]
+link Admin to UC23--><g id="link_Admin_UC23"><path d="M5019,129.9628 C5019,129.9628 5019,197.2928 5019,197.2928 " fill="none" id="Admin-to-UC23" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="5019,202.2928,5023,193.2928,5019,197.2928,5015,193.2928,5019,202.2928" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="22" x="4996" y="159.6997">List</text></g><!--MD5=[f8d1b379c57c72f6886d55772d390904]
+link Admin to UC24--><g id="link_Admin_UC24"><path d="M4973.37,123.8628 C4920.33,123.8628 4840,123.8628 4840,123.8628 C4840,123.8628 4840,196.4428 4840,196.4428 " fill="none" id="Admin-to-UC24" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="4840,201.4428,4844,192.4428,4840,196.4428,4836,192.4428,4840,201.4428" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="48" x="4821.4" y="119.9297">Monitor</text></g><!--MD5=[2613739e00dcd55efc42fc291235699a]
+link Admin to UC25--><g id="link_Admin_UC25"><path d="M4973.26,110.8628 C4874.27,110.8628 4649,110.8628 4649,110.8628 C4649,110.8628 4649,194.8028 4649,194.8028 " fill="none" id="Admin-to-UC25" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="4649,199.8028,4653,190.8028,4649,194.8028,4645,190.8028,4649,199.8028" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="42" x="4726.16" y="106.9297">Report</text></g><!--MD5=[cc75565eee2eb5a7aeb4e74dbc790f15]
+link UC12 to UC7--><g id="link_UC12_UC7"><path d="M539,232.4528 C539,246.3428 539,265.8628 539,265.8628 C539,265.8628 1911.3,265.8628 1911.3,265.8628 C1911.3,265.8628 1911.3,237.2028 1911.3,237.2028 " fill="none" id="UC12-to-UC7" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="1911.3,232.2028,1907.3,241.2028,1911.3,237.2028,1915.3,241.2028,1911.3,232.2028" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="1160.78" y="261.9297">«include»</text></g><!--MD5=[4b5c43a999495ab8cb15bb23314ecd3a]
+link UC12 to UC17--><g id="link_UC12_UC17"><path d="M506,234.4128 C506,249.0828 506,268.8628 506,268.8628 C506,268.8628 2528,268.8628 2528,268.8628 C2528,268.8628 2528,242.4828 2528,242.4828 " fill="none" id="UC12-to-UC17" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="2528,237.4828,2524,246.4828,2528,242.4828,2532,246.4828,2528,237.4828" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="1450.96" y="264.9297">«include»</text></g><!--MD5=[728f4c5aa6709bc33b59d4b19e882f3c]
+link UC14 to UC17--><g id="link_UC14_UC17"><path d="M888,236.5228 C888,247.2428 888,258.8628 888,258.8628 C888,258.8628 2487.75,258.8628 2487.75,258.8628 C2487.75,258.8628 2487.75,240.1328 2487.75,240.1328 " fill="none" id="UC14-to-UC17" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="2487.75,235.1328,2483.75,244.1328,2487.75,240.1328,2491.75,244.1328,2487.75,235.1328" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="1624.07" y="271.9297">«include»</text></g><!--MD5=[5e4924cf222ef5ba5ac85864e99d0e58]
+link UC15 to UC7--><g id="link_UC15_UC7"><path d="M692,238.5428 C692,250.2628 692,262.8628 692,262.8628 C692,262.8628 1883.1,262.8628 1883.1,262.8628 C1883.1,262.8628 1883.1,240.2428 1883.1,240.2428 " fill="none" id="UC15-to-UC7" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="1883.1,235.2428,1879.1,244.2428,1883.1,240.2428,1887.1,244.2428,1883.1,235.2428" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="1224.7" y="258.9297">«include»</text></g><!--MD5=[4bc888f638128db0a1906c01f7a7247d]
+link UC16 to UC12--><g id="link_UC16_UC12"><path d="M404.58,218.8628 C404.58,218.8628 434.96,218.8628 434.96,218.8628 " fill="none" id="UC16-to-UC12" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="439.96,218.8628,430.96,214.8628,434.96,218.8628,430.96,222.8628,439.96,218.8628" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="405.02" y="231.9297">«include»</text></g><!--MD5=[b8f64d3c5c17d106db6dddf96bc5dfe4]
+link UC17 to UC18--><g id="link_UC17_UC18"><path d="M2608.57,218.8628 C2608.57,218.8628 2638.74,218.8628 2638.74,218.8628 " fill="none" id="UC17-to-UC18" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="2643.74,218.8628,2634.74,214.8628,2638.74,218.8628,2634.74,222.8628,2643.74,218.8628" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="2593.16" y="231.9297">«include»</text></g><!--MD5=[87298e600be659854111ff868a6ba3e7]
+link UC20 to UC17--><g id="link_UC20_UC17"><path d="M2412.54,218.8628 C2412.54,218.8628 2442.28,218.8628 2442.28,218.8628 " fill="none" id="UC20-to-UC17" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="2447.28,218.8628,2438.28,214.8628,2442.28,218.8628,2438.28,222.8628,2447.28,218.8628" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="2396.91" y="231.9297">«include»</text></g><!--MD5=[436623159342f13c9fd9ed0a1f967804]
+link UC2 to UC5--><g id="link_UC2_UC5"><path d="M3599.52,218.8628 C3599.52,218.8628 3629.45,218.8628 3629.45,218.8628 " fill="none" id="UC2-to-UC5" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="3634.45,218.8628,3625.45,214.8628,3629.45,218.8628,3625.45,222.8628,3634.45,218.8628" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="61" x="3583.99" y="231.9297">«include»</text></g><!--MD5=[dc79d81276dce3a3f22b89eb7a274eb3]
+link UC9 to UC7--><g id="link_UC9_UC7"><path d="M1763.77,218.8628 C1763.77,218.8628 1793.29,218.8628 1793.29,218.8628 " fill="none" id="UC9-to-UC7" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="1798.29,218.8628,1789.29,214.8628,1793.29,218.8628,1789.29,222.8628,1798.29,218.8628" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="60" x="1764.03" y="231.9297">«extend»</text></g><!--MD5=[bd8b5132c73f2f83420faeb00a931727]
+link UC10 to UC7--><g id="link_UC10_UC7"><path d="M1479,236.1328 C1479,244.1228 1479,251.8628 1479,251.8628 C1479,251.8628 1826.7,251.8628 1826.7,251.8628 C1826.7,251.8628 1826.7,237.2828 1826.7,237.2828 " fill="none" id="UC10-to-UC7" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="1826.7,232.2828,1822.7,241.2828,1826.7,237.2828,1830.7,241.2828,1826.7,232.2828" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="60" x="1591.28" y="247.9297">«extend»</text></g><!--MD5=[ec9f7e13411305357bf1604f950fc7e5]
+link UC11 to UC7--><g id="link_UC11_UC7"><path d="M1302,235.2028 C1302,245.1128 1302,255.8628 1302,255.8628 C1302,255.8628 1854.9,255.8628 1854.9,255.8628 C1854.9,255.8628 1854.9,240.2028 1854.9,240.2028 " fill="none" id="UC11-to-UC7" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="1854.9,235.2028,1850.9,244.2028,1854.9,240.2028,1858.9,244.2028,1854.9,235.2028" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="60" x="1514.95" y="251.9297">«extend»</text></g><!--MD5=[7089098771a188e4f78c65cfe3a404f1]
+link UC19 to UC13--><g id="link_UC19_UC13"><path d="M2002.33,210.7428 C2002.33,195.4528 2002.33,163.8628 2002.33,163.8628 C2002.33,163.8628 143.33,163.8628 143.33,163.8628 C143.33,163.8628 143.33,194.3128 143.33,194.3128 " fill="none" id="UC19-to-UC13" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="143.33,199.3128,147.33,190.3128,143.33,194.3128,139.33,190.3128,143.33,199.3128" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="60" x="1020.05" y="159.9297">«extend»</text></g><!--MD5=[64b072a568002cba0629035acfb76e72]
+link UC1 to GMN802--><g id="link_UC1_GMN802"><path d="M3409,237.4828 C3409,241.6528 3409,244.8628 3409,244.8628 C3409,244.8628 3947,244.8628 3947,244.8628 C3947,244.8628 3947,242.4528 3947,239.0928 " fill="none" id="UC1-GMN802" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/></g><!--MD5=[21fe91344b2d0e8a146468dede569397]
+link UC12 to GMN805--><g id="link_UC12_GMN805"><path d="M473,232.4928 C473,248.4828 473,272.8628 473,272.8628 C473,272.8628 4193,272.8628 4193,272.8628 C4193,272.8628 4193,254.3228 4193,238.9728 " fill="none" id="UC12-GMN805" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/></g><!--MD5=[65d4b703d22a50b3779d7f070bc22cde]
+link UC17 to GMN808--><g id="link_UC17_GMN808"><path d="M2568.25,234.9128 C2568.25,242.0528 2568.25,248.8628 2568.25,248.8628 C2568.25,248.8628 4429,248.8628 4429,248.8628 C4429,248.8628 4429,244.4628 4429,239.0428 " fill="none" id="UC17-GMN808" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/></g><rect fill="#FEFEFE" height="16.2969" id="_caption" style="stroke:none;stroke-width:1.0;" width="490" x="2606.75" y="282.9956"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="490" x="2606.75" y="295.9907">Actors: Passenger, Admin | Services: User, Train, Reservation, Payment</text><!--MD5=[5e52074b6fe0a419ca1212be35f6bddc]
+@startuml
+skinparam linetype ortho
+skinparam backgroundColor #FEFEFE
+skinparam ActorBorderColor #666666
+skinparam UsecaseBorderColor #666666
+skinparam UsecaseBackgroundColor #E6F3FF
+
+title Railway Reservation System - Use Case Diagram
+caption Actors: Passenger, Admin | Services: User, Train, Reservation, Payment
+
+' Define Actors
+actor "Passenger" as Passenger
+actor "Administrator" as Admin
+
+' User Service Use Cases
+package "User Service\n[Port: 8081]" #FFE6E6 {
+    usecase "Register Account" as UC1
+    usecase "Login" as UC2
+    usecase "View Profile" as UC3
+    usecase "Update Profile" as UC4
+    usecase "Change Password" as UC5
+    usecase "Logout" as UC6
+}
+
+' Train Details Use Cases
+package "Train Details\n[Port: 8090]" #E6FFE6 {
+    usecase "Search Trains" as UC7
+    usecase "View Train Schedule" as UC8
+    usecase "View Available Seats" as UC9
+    usecase "Filter by Route" as UC10
+    usecase "Filter by Date" as UC11
+}
+
+' Train Reservation Use Cases
+package "Train Reservation\n[Port: 8091]" #FFF9E6 {
+    usecase "Book Ticket" as UC12
+    usecase "View Booking History" as UC13
+    usecase "Cancel Booking" as UC14
+    usecase "Modify Reservation" as UC15
+    usecase "Generate E-Ticket" as UC16
+}
+
+' Payment Gateway Use Cases
+package "Payment Gateway\n[Port: 8083]" #F0E6FF {
+    usecase "Process Payment" as UC17
+    usecase "Validate Payment" as UC18
+    usecase "View Payment History" as UC19
+    usecase "Handle Payment Failure" as UC20
+}
+
+' Admin Management Use Cases
+package "Admin Operations" #FFE6F3 {
+    usecase "Manage Trains" as UC21
+    usecase "Update Schedule" as UC22
+    usecase "View User List" as UC23
+    usecase "View Bookings" as UC24
+    usecase "Generate Reports" as UC25
+}
+
+' Passenger Use Cases
+Passenger - -> UC1 : Register
+Passenger - -> UC2 : Login
+Passenger - -> UC3 : View
+Passenger - -> UC4 : Update
+Passenger - -> UC5 : Change
+Passenger - -> UC6 : Logout
+
+Passenger - -> UC7 : Search
+Passenger - -> UC8 : View
+Passenger - -> UC9 : Check
+Passenger - -> UC10 : Filter
+Passenger - -> UC11 : Filter
+
+Passenger - -> UC12 : Book
+Passenger - -> UC13 : View
+Passenger - -> UC14 : Cancel
+Passenger - -> UC15 : Modify
+Passenger - -> UC16 : Download
+
+Passenger - -> UC17 : Pay
+Passenger - -> UC18 : Confirm
+Passenger - -> UC19 : Check
+Passenger - -> UC20 : Retry
+
+' Admin Use Cases
+Admin - -> UC21 : Manage
+Admin - -> UC22 : Update
+Admin - -> UC23 : List
+Admin - -> UC24 : Monitor
+Admin - -> UC25 : Report
+
+' Include Relationships
+UC12 .> UC7 : <<include>>
+UC12 .> UC17 : <<include>>
+UC14 .> UC17 : <<include>>
+UC15 .> UC7 : <<include>>
+UC16 .> UC12 : <<include>>
+UC17 .> UC18 : <<include>>
+UC20 .> UC17 : <<include>>
+UC2 .> UC5 : <<include>>
+
+' Extend Relationships
+UC9 .> UC7 : <<extend>>
+UC10 .> UC7 : <<extend>>
+UC11 .> UC7 : <<extend>>
+UC19 .> UC13 : <<extend>>
+
+note right of UC1
+  Passenger creates new account
+  with email & password
+end note
+
+note right of UC12
+  Core use case: Select train,
+  seats, and confirm booking
+end note
+
+note right of UC17
+  Payment via Stripe:
+  Card validation & processing
+end note
+
+note right of UC21
+  Admin: Add/Edit/Delete trains
+  Update routes & schedules
+end note
+@enduml
+
+@startuml
+skinparam linetype ortho
+skinparam backgroundColor #FEFEFE
+skinparam ActorBorderColor #666666
+skinparam UsecaseBorderColor #666666
+skinparam UsecaseBackgroundColor #E6F3FF
+
+title Railway Reservation System - Use Case Diagram
+caption Actors: Passenger, Admin | Services: User, Train, Reservation, Payment
+
+actor "Passenger" as Passenger
+actor "Administrator" as Admin
+
+package "User Service\n[Port: 8081]" #FFE6E6 {
+    usecase "Register Account" as UC1
+    usecase "Login" as UC2
+    usecase "View Profile" as UC3
+    usecase "Update Profile" as UC4
+    usecase "Change Password" as UC5
+    usecase "Logout" as UC6
+}
+
+package "Train Details\n[Port: 8090]" #E6FFE6 {
+    usecase "Search Trains" as UC7
+    usecase "View Train Schedule" as UC8
+    usecase "View Available Seats" as UC9
+    usecase "Filter by Route" as UC10
+    usecase "Filter by Date" as UC11
+}
+
+package "Train Reservation\n[Port: 8091]" #FFF9E6 {
+    usecase "Book Ticket" as UC12
+    usecase "View Booking History" as UC13
+    usecase "Cancel Booking" as UC14
+    usecase "Modify Reservation" as UC15
+    usecase "Generate E-Ticket" as UC16
+}
+
+package "Payment Gateway\n[Port: 8083]" #F0E6FF {
+    usecase "Process Payment" as UC17
+    usecase "Validate Payment" as UC18
+    usecase "View Payment History" as UC19
+    usecase "Handle Payment Failure" as UC20
+}
+
+package "Admin Operations" #FFE6F3 {
+    usecase "Manage Trains" as UC21
+    usecase "Update Schedule" as UC22
+    usecase "View User List" as UC23
+    usecase "View Bookings" as UC24
+    usecase "Generate Reports" as UC25
+}
+
+Passenger - -> UC1 : Register
+Passenger - -> UC2 : Login
+Passenger - -> UC3 : View
+Passenger - -> UC4 : Update
+Passenger - -> UC5 : Change
+Passenger - -> UC6 : Logout
+
+Passenger - -> UC7 : Search
+Passenger - -> UC8 : View
+Passenger - -> UC9 : Check
+Passenger - -> UC10 : Filter
+Passenger - -> UC11 : Filter
+
+Passenger - -> UC12 : Book
+Passenger - -> UC13 : View
+Passenger - -> UC14 : Cancel
+Passenger - -> UC15 : Modify
+Passenger - -> UC16 : Download
+
+Passenger - -> UC17 : Pay
+Passenger - -> UC18 : Confirm
+Passenger - -> UC19 : Check
+Passenger - -> UC20 : Retry
+
+Admin - -> UC21 : Manage
+Admin - -> UC22 : Update
+Admin - -> UC23 : List
+Admin - -> UC24 : Monitor
+Admin - -> UC25 : Report
+
+UC12 .> UC7 : <<include>>
+UC12 .> UC17 : <<include>>
+UC14 .> UC17 : <<include>>
+UC15 .> UC7 : <<include>>
+UC16 .> UC12 : <<include>>
+UC17 .> UC18 : <<include>>
+UC20 .> UC17 : <<include>>
+UC2 .> UC5 : <<include>>
+
+UC9 .> UC7 : <<extend>>
+UC10 .> UC7 : <<extend>>
+UC11 .> UC7 : <<extend>>
+UC19 .> UC13 : <<extend>>
+
+note right of UC1
+  Passenger creates new account
+  with email & password
+end note
+
+note right of UC12
+  Core use case: Select train,
+  seats, and confirm booking
+end note
+
+note right of UC17
+  Payment via Stripe:
+  Card validation & processing
+end note
+
+note right of UC21
+  Admin: Add/Edit/Delete trains
+  Update routes & schedules
+end note
+@enduml
+
+PlantUML version 1.2022.7(Mon Aug 22 17:01:30 UTC 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

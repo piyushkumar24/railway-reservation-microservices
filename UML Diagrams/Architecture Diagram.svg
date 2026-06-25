@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="1180px" preserveAspectRatio="none" style="width:964px;height:1180px;background:#FEFEFE;" version="1.1" viewBox="0 0 964 1180" width="964px" zoomAndPan="magnify"><defs/><g><rect fill="#FEFEFE" height="26.2969" id="_title" style="stroke:none;stroke-width:1.0;" width="461" x="244.5" y="5"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="451" x="249.5" y="22.9951">Railway Reservation System - Microservices Architecture</text><!--MD5=[600d0db911510088eac6d54f1681a819]
+cluster Client Layer--><g id="cluster_Client Layer"><path d="M265.5,43.2969 L360.5,43.2969 A3.75,3.75 0 0 1 363,45.7969 L370,65.5938 L370.5,65.5938 A2.5,2.5 0 0 1 373,68.0938 L373,167.7969 A2.5,2.5 0 0 1 370.5,170.2969 L265.5,170.2969 A2.5,2.5 0 0 1 263,167.7969 L263,45.7969 A2.5,2.5 0 0 1 265.5,43.2969 " fill="#FFE6E6" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="263" x2="370" y1="65.5938" y2="65.5938"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="94" x="267" y="58.292">Client Layer</text></g><!--MD5=[20739893a3f680369e2b8e6f2c345f86]
+cluster API Gateway--><g id="cluster_API Gateway"><path d="M208.5,194.2969 L308.5,194.2969 A3.75,3.75 0 0 1 311,196.7969 L318,216.5938 L427.5,216.5938 A2.5,2.5 0 0 1 430,219.0938 L430,321.7969 A2.5,2.5 0 0 1 427.5,324.2969 L208.5,324.2969 A2.5,2.5 0 0 1 206,321.7969 L206,196.7969 A2.5,2.5 0 0 1 208.5,194.2969 " fill="#E6F3FF" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="206" x2="318" y1="216.5938" y2="216.5938"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="99" x="210" y="209.292">API Gateway</text></g><!--MD5=[a1031f88ef5cf93c0f1552ad29602beb]
+cluster Service Discovery--><g id="cluster_Service Discovery"><path d="M136.5,843.2969 L279.5,843.2969 A3.75,3.75 0 0 1 282,845.7969 L289,865.5938 L313.5,865.5938 A2.5,2.5 0 0 1 316,868.0938 L316,970.7969 A2.5,2.5 0 0 1 313.5,973.2969 L136.5,973.2969 A2.5,2.5 0 0 1 134,970.7969 L134,845.7969 A2.5,2.5 0 0 1 136.5,843.2969 " fill="#FFF9E6" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="134" x2="289" y1="865.5938" y2="865.5938"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="142" x="138" y="858.292">Service Discovery</text></g><!--MD5=[f72e8905bd6e3a370cb106f12698fafd]
+cluster Microservices--><g id="cluster_Microservices"><path d="M163.5,348.2969 L274.5,348.2969 A3.75,3.75 0 0 1 277,350.7969 L284,370.5938 L639.5,370.5938 A2.5,2.5 0 0 1 642,373.0938 L642,678.7969 A2.5,2.5 0 0 1 639.5,681.2969 L163.5,681.2969 A2.5,2.5 0 0 1 161,678.7969 L161,350.7969 A2.5,2.5 0 0 1 163.5,348.2969 " fill="#E6FFE6" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="161" x2="284" y1="370.5938" y2="370.5938"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="110" x="165" y="363.292">Microservices</text></g><!--MD5=[023fe2768d341cd525e8503fdfbee177]
+cluster Data Layer--><g id="cluster_Data Layer"><path d="M228.5,705.7969 L313.5,705.7969 A3.75,3.75 0 0 1 316,708.2969 L323,728.0938 L954.5,728.0938 A2.5,2.5 0 0 1 957,730.5938 L957,816.2969 A2.5,2.5 0 0 1 954.5,818.7969 L228.5,818.7969 A2.5,2.5 0 0 1 226,816.2969 L226,708.2969 A2.5,2.5 0 0 1 228.5,705.7969 " fill="#FFE6F3" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="226" x2="323" y1="728.0938" y2="728.0938"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="84" x="230" y="720.792">Data Layer</text></g><!--MD5=[13d7899ea3604682320811ddebea1115]
+cluster External Services--><g id="cluster_External Services"><path d="M8.5,705.2969 L146.5,705.2969 A3.75,3.75 0 0 1 149,707.7969 L156,727.5938 L199.5,727.5938 A2.5,2.5 0 0 1 202,730.0938 L202,816.7969 A2.5,2.5 0 0 1 199.5,819.2969 L8.5,819.2969 A2.5,2.5 0 0 1 6,816.7969 L6,707.7969 A2.5,2.5 0 0 1 8.5,705.2969 " fill="#F5F5F5" style="stroke:#000000;stroke-width:1.5;"/><line style="stroke:#000000;stroke-width:1.5;" x1="6" x2="156" y1="727.5938" y2="727.5938"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="137" x="10" y="720.292">External Services</text></g><!--MD5=[7eeebffe8f5bd87c90d14dbc297525aa]
+entity WebClient--><g id="elem_WebClient"><ellipse cx="318" cy="86.7969" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M318,94.7969 L318,121.7969 M305,102.7969 L331,102.7969 M318,121.7969 L305,136.7969 M318,121.7969 L331,136.7969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="74" x="281" y="151.292">Web Client</text></g><!--MD5=[61e1bfc17827324760632ef8aa82456e]
+entity APIGateway--><g id="elem_APIGateway"><rect fill="#F1F1F1" height="78.8906" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="191" x="222.5" y="229.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="393.5" y="234.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="391.5" y="236.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="391.5" y="240.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="237.5" y="262.292">API Gateway</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="237.5" y="278.5889">[Port: 9001]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="151" x="237.5" y="294.8857">Spring Cloud Gateway</text></g><!--MD5=[0fa22464cc5a792058254e91c17e742e]
+entity EurekaServer--><g id="elem_EurekaServer"><rect fill="#F1F1F1" height="78.8906" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="150" x="150" y="878.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="280" y="883.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="278" y="885.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="278" y="889.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="96" x="165" y="911.292">Eureka Server</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="165" y="927.5889">[Port: 8761]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="110" x="165" y="943.8857">Service Registry</text></g><!--MD5=[43a817812dddb31c7306ddcbea69bb00]
+entity UserService--><g id="elem_UserService"><rect fill="#F1F1F1" height="111.4844" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="185" x="441.5" y="383.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="606.5" y="388.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="604.5" y="390.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="604.5" y="394.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="86" x="456.5" y="416.292">User Service</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="456.5" y="432.5889">[Port: 8081]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="145" x="456.5" y="448.8857">✓ JWT Authentication</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="143" x="456.5" y="465.1826">✓ User Management</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="62" x="456.5" y="481.4795">✓ MySQL</text></g><!--MD5=[ac962a9b3ac564d3370e7e2bd504b56a]
+entity TrainDetails--><g id="elem_TrainDetails"><rect fill="#F1F1F1" height="111.4844" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="216" x="177" y="554.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="373" y="559.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="371" y="561.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="371" y="565.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="85" x="192" y="587.292">Train Details</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="192" y="603.5889">[Port: 8090]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="131" x="192" y="619.8857">✓ Train Information</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="176" x="192" y="636.1826">✓ Schedule Management</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="62" x="192" y="652.4795">✓ MySQL</text></g><!--MD5=[4657bc8f1fcd48d3dcaa924a815bf769]
+entity TrainReservation--><g id="elem_TrainReservation"><rect fill="#F1F1F1" height="111.4844" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="178" x="229" y="383.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="387" y="388.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="385" y="390.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="385" y="394.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="120" x="244" y="416.292">Train Reservation</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="244" y="432.5889">[Port: 8091]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="125" x="244" y="448.8857">✓ Booking Engine</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="138" x="244" y="465.1826">✓ Reservation Logic</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="62" x="244" y="481.4795">✓ MySQL</text></g><!--MD5=[72a9586c6036bc828fb9ec987b717d65]
+entity PaymentGateway--><g id="elem_PaymentGateway"><rect fill="#F1F1F1" height="111.4844" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="197" x="428.5" y="554.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="605.5" y="559.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="603.5" y="561.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="603.5" y="565.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123" x="443.5" y="587.292">Payment Gateway</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="443.5" y="603.5889">[Port: 8083]</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134" x="443.5" y="619.8857">✓ Stripe Integration</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="157" x="443.5" y="636.1826">✓ Payment Processing</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="62" x="443.5" y="652.4795">✓ MySQL</text></g><!--MD5=[4cb1a77ed2eb8d68526d3b4b446f1016]
+entity UserDB--><g id="elem_UserDB"><path d="M789,750.7969 C789,740.7969 865,740.7969 865,740.7969 C865,740.7969 941,740.7969 941,750.7969 L941,792.3906 C941,802.3906 865,802.3906 865,802.3906 C865,802.3906 789,802.3906 789,792.3906 L789,750.7969 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/><path d="M789,750.7969 C789,760.7969 865,760.7969 865,760.7969 C865,760.7969 941,760.7969 941,750.7969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="132" x="799" y="777.792">railway_userservice</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="799" y="794.0889">MySQL 8.0</text></g><!--MD5=[59b256cdf5d98f47f60da09db6255d1e]
+entity TrainDB--><g id="elem_TrainDB"><path d="M242.5,750.7969 C242.5,740.7969 316,740.7969 316,740.7969 C316,740.7969 389.5,740.7969 389.5,750.7969 L389.5,792.3906 C389.5,802.3906 316,802.3906 316,802.3906 C316,802.3906 242.5,802.3906 242.5,792.3906 L242.5,750.7969 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/><path d="M242.5,750.7969 C242.5,760.7969 316,760.7969 316,760.7969 C316,760.7969 389.5,760.7969 389.5,750.7969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="127" x="252.5" y="777.792">railway_traindetails</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="252.5" y="794.0889">MySQL 8.0</text></g><!--MD5=[6bb76294ba22cbf73d2cd9587c660c11]
+entity ReservationDB--><g id="elem_ReservationDB"><path d="M604.5,750.7969 C604.5,740.7969 679,740.7969 679,740.7969 C679,740.7969 753.5,740.7969 753.5,750.7969 L753.5,792.3906 C753.5,802.3906 679,802.3906 679,802.3906 C679,802.3906 604.5,802.3906 604.5,792.3906 L604.5,750.7969 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/><path d="M604.5,750.7969 C604.5,760.7969 679,760.7969 679,760.7969 C679,760.7969 753.5,760.7969 753.5,750.7969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="129" x="614.5" y="777.792">railway_reservation</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="614.5" y="794.0889">MySQL 8.0</text></g><!--MD5=[00e3ef5627303af1bc707b226074a432]
+entity PaymentDB--><g id="elem_PaymentDB"><path d="M425,750.7969 C425,740.7969 497,740.7969 497,740.7969 C497,740.7969 569,740.7969 569,750.7969 L569,792.3906 C569,802.3906 497,802.3906 497,802.3906 C497,802.3906 425,802.3906 425,792.3906 L425,750.7969 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/><path d="M425,750.7969 C425,760.7969 497,760.7969 497,760.7969 C497,760.7969 569,760.7969 569,750.7969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="435" y="777.792">payment_gateway</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="72" x="435" y="794.0889">MySQL 8.0</text></g><!--MD5=[64032fa4379ea5de82d534168688e525]
+entity Stripe--><g id="elem_Stripe"><rect fill="#F1F1F1" height="62.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="164" x="22" y="740.2969"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="166" y="745.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="164" y="747.2969"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="164" y="751.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="40" x="37" y="773.292">Stripe</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="37" y="789.5889">[Payment Service]</text></g><g id="elem_GMN648"><path d="M448.5,233.2969 L448.5,277.2969 L413.76,281.2969 L448.5,285.2969 L448.5,303.8281 A0,0 0 0 0 448.5,303.8281 L631.5,303.8281 A0,0 0 0 0 631.5,303.8281 L631.5,243.2969 L621.5,233.2969 L448.5,233.2969 A0,0 0 0 0 448.5,233.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M621.5,233.2969 L621.5,243.2969 L631.5,243.2969 L621.5,233.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="154" x="454.5" y="250.3638">API Gateway Routes:</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="75" x="454.5" y="265.4966">- Port: 9001</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="104" x="454.5" y="280.6294">- Context Path: /</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="162" x="454.5" y="295.7622">- Routes to microservices</text></g><g id="elem_GMN651"><path d="M335,882.2969 L335,952.8281 L525,952.8281 L525,892.2969 L515,882.2969 L335,882.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M515,882.2969 L515,892.2969 L525,892.2969 L515,882.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="134" x="341" y="899.3638">Service Discovery:</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="169" x="341" y="914.4966">- Eureka Server Port: 8761</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="133" x="341" y="929.6294">- All services register</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="160" x="341" y="944.7622">- Dynamic service lookup</text></g><g id="elem_GMN654"><path d="M289,1017.2969 L289,1148.3594 A0,0 0 0 0 289,1148.3594 L571,1148.3594 A0,0 0 0 0 571,1148.3594 L571,1027.2969 L561,1017.2969 L434,1017.2969 L430,953.5969 L426,1017.2969 L289,1017.2969 A0,0 0 0 0 289,1017.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><path d="M561,1017.2969 L561,1027.2969 L571,1027.2969 L561,1017.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacing" textLength="134" x="295" y="1034.3638">Technology Stack:</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="212" x="295" y="1049.4966">✓ Framework: Spring Boot 2.7.14</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="117" x="295" y="1064.6294">✓ Java Version: 11</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="261" x="295" y="1079.7622">✓ Cloud: Spring Cloud (Eureka, Gateway)</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="250" x="295" y="1094.895">✓ Database: MySQL 8.0+ (Per Service)</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="137" x="295" y="1110.0278">✓ Authentication: JWT</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="191" x="295" y="1125.1606">✓ Payment: Stripe Integration</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="126" x="295" y="1140.2935">✓ Build Tool: Maven</text></g><!--MD5=[b06dc38c35347b057a7b32f0dc8cd512]
+link WebClient to APIGateway--><g id="link_WebClient_APIGateway"><path d="M318,154.3869 C318,154.3869 318,224.0669 318,224.0669 " fill="none" id="WebClient-to-APIGateway" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="318,229.0669,322,220.0669,318,224.0669,314,220.0669,318,229.0669" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="68" x="239" y="170.2938">HTTP/REST</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="88" x="229" y="185.4266">[All Requests]</text></g><!--MD5=[4446e11dc333c7dd44c45e05c2023a92]
+link APIGateway to UserService--><g id="link_APIGateway_UserService"><path d="M413.75,257.2969 C418.39,257.2969 421.17,257.2969 421.17,257.2969 C421.17,257.2969 421.17,420.2969 421.17,420.2969 C421.17,420.2969 436.34,420.2969 436.34,420.2969 " fill="none" id="APIGateway-to-UserService" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="441.34,420.2969,432.34,416.2969,436.34,420.2969,432.34,424.2969,441.34,420.2969" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="93" x="327.17" y="323.7438">/api/v1/auth/**</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="76" x="335.67" y="338.8766">[Port: 8081]</text></g><!--MD5=[b4f6dcee0ccb371451ce7e666f002262]
+link APIGateway to TrainDetails--><g id="link_APIGateway_TrainDetails"><path d="M222.27,269.2969 C208.97,269.2969 199.75,269.2969 199.75,269.2969 C199.75,269.2969 199.75,548.9469 199.75,548.9469 " fill="none" id="APIGateway-to-TrainDetails" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="199.75,553.9469,203.75,544.9469,199.75,548.9469,195.75,544.9469,199.75,553.9469" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="107" x="91.75" y="378.9338">/api/v1/search/**</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="76" x="107.25" y="394.0666">[Port: 8090]</text></g><!--MD5=[b179a8065d4cff7fa31352551bdd764f]
+link APIGateway to TrainReservation--><g id="link_APIGateway_TrainReservation"><path d="M318,308.6569 C318,308.6569 318,378.0969 318,378.0969 " fill="none" id="APIGateway-to-TrainReservation" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="318,383.0969,322,374.0969,318,378.0969,314,374.0969,318,383.0969" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="105" x="212" y="324.4438">/api/v1/orders/**</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="76" x="226.5" y="339.5766">[Port: 8091]</text></g><!--MD5=[b47017152e769b7792b77102632f8307]
+link UserService to EurekaServer--><g id="link_UserService_EurekaServer"><path d="M441.22,457.2969 C427.21,457.2969 417.33,457.2969 417.33,457.2969 C417.33,457.2969 417.33,853.2969 417.33,853.2969 C417.33,853.2969 280.83,853.2969 280.83,853.2969 C280.83,853.2969 280.83,873.0469 280.83,873.0469 " fill="none" id="UserService-to-EurekaServer" style="stroke:#666666;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#666666" points="280.83,878.0469,284.83,869.0469,280.83,873.0469,276.83,869.0469,280.83,878.0469" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="305.33" y="717.5438">Register/Discover</text></g><!--MD5=[3ff6c9e841c80c33d3475b1c46214443]
+link TrainDetails to EurekaServer--><g id="link_TrainDetails_EurekaServer"><path d="M204.83,665.5769 C204.83,665.5769 204.83,873.0969 204.83,873.0969 " fill="none" id="TrainDetails-to-EurekaServer" style="stroke:#666666;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#666666" points="204.83,878.0969,208.83,869.0969,204.83,873.0969,200.83,869.0969,204.83,878.0969" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="149.33" y="782.4038">Register/Discover</text></g><!--MD5=[c0bd3bddf78ffa8d74299ff278aa8ca0]
+link TrainReservation to EurekaServer--><g id="link_TrainReservation_EurekaServer"><path d="M396.5,494.6069 C396.5,602.3069 396.5,828.2969 396.5,828.2969 C396.5,828.2969 261.67,828.2969 261.67,828.2969 C261.67,828.2969 261.67,873.2769 261.67,873.2769 " fill="none" id="TrainReservation-to-EurekaServer" style="stroke:#666666;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#666666" points="261.67,878.2769,265.67,869.2769,261.67,873.2769,257.67,869.2769,261.67,878.2769" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="397.5" y="747.4238">Register/Discover</text></g><!--MD5=[a40204d41de6e18ba98b698a1b5c6180]
+link PaymentGateway to EurekaServer--><g id="link_PaymentGateway_EurekaServer"><path d="M498.75,665.3869 C498.75,693.7269 498.75,722.2969 498.75,722.2969 C498.75,722.2969 223.67,722.2969 223.67,722.2969 C223.67,722.2969 223.67,873.2369 223.67,873.2369 " fill="none" id="PaymentGateway-to-EurekaServer" style="stroke:#666666;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#666666" points="223.67,878.2369,227.67,869.2369,223.67,873.2369,219.67,869.2369,223.67,878.2369" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="202.19" y="735.3638">Register/Discover</text></g><!--MD5=[a44ca17e919968dfe98b25a2c2dd76b3]
+link TrainReservation to TrainDetails--><g id="link_TrainReservation_TrainDetails"><path d="M311,494.3169 C311,494.3169 311,549.2669 311,549.2669 " fill="none" id="TrainReservation-to-TrainDetails" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="311,554.2669,315,545.2669,311,549.2669,307,545.2669,311,554.2669" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="85" x="197" y="534.8538">Get Train Info</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="141" x="169" y="549.9866">[http://localhost:8090]</text></g><!--MD5=[d31f8771a38db1c864fddf054a223a5a]
+link TrainReservation to PaymentGateway--><g id="link_TrainReservation_PaymentGateway"><path d="M403.5,494.4769 C403.5,544.5569 403.5,610.2969 403.5,610.2969 C403.5,610.2969 423.49,610.2969 423.49,610.2969 " fill="none" id="TrainReservation-to-PaymentGateway" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="428.49,610.2969,419.49,606.2969,423.49,610.2969,419.49,614.2969,428.49,610.2969" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="419.5" y="543.4538">Process Payment</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="141" x="404.5" y="558.5866">[http://localhost:8083]</text></g><!--MD5=[7d64ced4b3f3667ae0b84dde45c9bf64]
+link PaymentGateway to Stripe--><g id="link_PaymentGateway_Stripe"><path d="M463.62,665.5369 C463.62,685.5569 463.62,703.2969 463.62,703.2969 C463.62,703.2969 181.5,703.2969 181.5,703.2969 C181.5,703.2969 181.5,734.9569 181.5,734.9569 " fill="none" id="PaymentGateway-to-Stripe" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="181.5,739.9569,185.5,730.9569,181.5,734.9569,177.5,730.9569,181.5,739.9569" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="135" x="189.61" y="716.3638">Process Transactions</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="72" x="221.11" y="731.4966">[Stripe API]</text></g><!--MD5=[e464e140ed95aea9ed19e0a590d36ae3]
+link UserService to UserDB--><g id="link_UserService_UserDB"><path d="M626.64,439.2969 C724.56,439.2969 865,439.2969 865,439.2969 C865,439.2969 865,735.5169 865,735.5169 " fill="none" id="UserService-to-UserDB" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="865,740.5169,869,731.5169,865,735.5169,861,731.5169,865,740.5169" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="753" y="464.2938">CRUD Operations</text></g><!--MD5=[46f1e6a8cb3df326eb0160de2e7ac10a]
+link TrainDetails to TrainDB--><g id="link_TrainDetails_TrainDB"><path d="M316,665.5469 C316,665.5469 316,735.5269 316,735.5269 " fill="none" id="TrainDetails-to-TrainDB" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="316,740.5269,320,731.5269,316,735.5269,312,731.5269,316,740.5269" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="204" y="696.6038">CRUD Operations</text></g><!--MD5=[4ffeb1c51534b18b7021646c4b77cd7e]
+link TrainReservation to ReservationDB--><g id="link_TrainReservation_ReservationDB"><path d="M400,494.5069 C400,566.9369 400,684.2969 400,684.2969 C400,684.2969 615,684.2969 615,684.2969 C615,684.2969 615,735.6969 615,735.6969 " fill="none" id="TrainReservation-to-ReservationDB" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="615,740.6969,619,731.6969,615,735.6969,611,731.6969,615,740.6969" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="326.31" y="680.3638">CRUD Operations</text></g><!--MD5=[b23ee7dab3071f9f333ce628bc121291]
+link PaymentGateway to PaymentDB--><g id="link_PaymentGateway_PaymentDB"><path d="M533.88,665.5469 C533.88,665.5469 533.88,735.5269 533.88,735.5269 " fill="none" id="PaymentGateway-to-PaymentDB" style="stroke:#666666;stroke-width:1.0;"/><polygon fill="#666666" points="533.88,740.5269,537.88,731.5269,533.88,735.5269,529.88,731.5269,533.88,740.5269" style="stroke:#666666;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="421.88" y="713.6038">CRUD Operations</text></g><!--MD5=[ffc1c0998cb50af317b3f1e8597ab061]
+link EurekaServer to GMN651--><g id="link_EurekaServer_GMN651"><path d="M300.17,918.2969 C311.48,918.2969 323.28,918.2969 334.94,918.2969 " fill="none" id="EurekaServer-GMN651" style="stroke:#666666;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/></g><rect fill="#FEFEFE" height="16.2969" id="_caption" style="stroke:none;stroke-width:1.0;" width="435" x="257.5" y="1155.3594"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="435" x="257.5" y="1168.3545">Spring Boot 2.7.14 | Java 11 | MySQL | Eureka Service Discovery</text><!--MD5=[b8e29a1b0430a38da8c91200a2cf0c57]
+@startuml
+skinparam linetype ortho
+skinparam backgroundColor #FEFEFE
+skinparam ArrowColor #666666
+skinparam ClassBorderColor #666666
+skinparam ClassBackgroundColor #EEEEEE
+
+' Title
+title Railway Reservation System - Microservices Architecture
+caption Spring Boot 2.7.14 | Java 11 | MySQL | Eureka Service Discovery
+
+' Client Layer
+package "Client Layer" #FFE6E6 {
+    actor "Web Client" as WebClient
+}
+
+' API Gateway Layer
+package "API Gateway" #E6F3FF {
+    component "API Gateway\n[Port: 9001]\nSpring Cloud Gateway" as APIGateway
+}
+
+' Service Discovery
+package "Service Discovery" #FFF9E6 {
+    component "Eureka Server\n[Port: 8761]\nService Registry" as EurekaServer
+}
+
+' Microservices
+package "Microservices" #E6FFE6 {
+    component "User Service\n[Port: 8081]\n✓ JWT Authentication\n✓ User Management\n✓ MySQL" as UserService
+    
+    component "Train Details\n[Port: 8090]\n✓ Train Information\n✓ Schedule Management\n✓ MySQL" as TrainDetails
+    
+    component "Train Reservation\n[Port: 8091]\n✓ Booking Engine\n✓ Reservation Logic\n✓ MySQL" as TrainReservation
+    
+    component "Payment Gateway\n[Port: 8083]\n✓ Stripe Integration\n✓ Payment Processing\n✓ MySQL" as PaymentGateway
+}
+
+' Databases
+package "Data Layer" #FFE6F3 {
+    database "railway_userservice\nMySQL 8.0" as UserDB
+    database "railway_traindetails\nMySQL 8.0" as TrainDB
+    database "railway_reservation\nMySQL 8.0" as ReservationDB
+    database "payment_gateway\nMySQL 8.0" as PaymentDB
+}
+
+' External Services
+package "External Services" #F5F5F5 {
+    component "Stripe\n[Payment Service]" as Stripe
+}
+
+' Relationships - Client to Gateway
+WebClient - -> APIGateway : HTTP/REST\n[All Requests]
+
+' Gateway to Services Routing
+APIGateway - -> UserService : /api/v1/auth/**\n[Port: 8081]
+APIGateway - -> TrainDetails : /api/v1/search/**\n[Port: 8090]
+APIGateway - -> TrainReservation : /api/v1/orders/**\n[Port: 8091]
+
+' Service Discovery Registration
+UserService -.-> EurekaServer : Register/Discover
+TrainDetails -.-> EurekaServer : Register/Discover
+TrainReservation -.-> EurekaServer : Register/Discover
+PaymentGateway -.-> EurekaServer : Register/Discover
+
+' Inter-service Communication
+TrainReservation - -> TrainDetails : Get Train Info\n[http://localhost:8090]
+TrainReservation - -> PaymentGateway : Process Payment\n[http://localhost:8083]
+PaymentGateway - -> Stripe : Process Transactions\n[Stripe API]
+
+' Database Connections
+UserService - -> UserDB : CRUD Operations
+TrainDetails - -> TrainDB : CRUD Operations
+TrainReservation - -> ReservationDB : CRUD Operations
+PaymentGateway - -> PaymentDB : CRUD Operations
+
+' Legend
+note right of APIGateway
+  **API Gateway Routes:**
+  - Port: 9001
+  - Context Path: /
+  - Routes to microservices
+end note
+
+note right of EurekaServer
+  **Service Discovery:**
+  - Eureka Server Port: 8761
+  - All services register
+  - Dynamic service lookup
+end note
+
+note bottom
+  **Technology Stack:**
+  ✓ Framework: Spring Boot 2.7.14
+  ✓ Java Version: 11
+  ✓ Cloud: Spring Cloud (Eureka, Gateway)
+  ✓ Database: MySQL 8.0+ (Per Service)
+  ✓ Authentication: JWT
+  ✓ Payment: Stripe Integration
+  ✓ Build Tool: Maven
+end note
+@enduml
+
+@startuml
+skinparam linetype ortho
+skinparam backgroundColor #FEFEFE
+skinparam ArrowColor #666666
+skinparam ClassBorderColor #666666
+skinparam ClassBackgroundColor #EEEEEE
+
+title Railway Reservation System - Microservices Architecture
+caption Spring Boot 2.7.14 | Java 11 | MySQL | Eureka Service Discovery
+
+package "Client Layer" #FFE6E6 {
+    actor "Web Client" as WebClient
+}
+
+package "API Gateway" #E6F3FF {
+    component "API Gateway\n[Port: 9001]\nSpring Cloud Gateway" as APIGateway
+}
+
+package "Service Discovery" #FFF9E6 {
+    component "Eureka Server\n[Port: 8761]\nService Registry" as EurekaServer
+}
+
+package "Microservices" #E6FFE6 {
+    component "User Service\n[Port: 8081]\n✓ JWT Authentication\n✓ User Management\n✓ MySQL" as UserService
+    
+    component "Train Details\n[Port: 8090]\n✓ Train Information\n✓ Schedule Management\n✓ MySQL" as TrainDetails
+    
+    component "Train Reservation\n[Port: 8091]\n✓ Booking Engine\n✓ Reservation Logic\n✓ MySQL" as TrainReservation
+    
+    component "Payment Gateway\n[Port: 8083]\n✓ Stripe Integration\n✓ Payment Processing\n✓ MySQL" as PaymentGateway
+}
+
+package "Data Layer" #FFE6F3 {
+    database "railway_userservice\nMySQL 8.0" as UserDB
+    database "railway_traindetails\nMySQL 8.0" as TrainDB
+    database "railway_reservation\nMySQL 8.0" as ReservationDB
+    database "payment_gateway\nMySQL 8.0" as PaymentDB
+}
+
+package "External Services" #F5F5F5 {
+    component "Stripe\n[Payment Service]" as Stripe
+}
+
+WebClient - -> APIGateway : HTTP/REST\n[All Requests]
+
+APIGateway - -> UserService : /api/v1/auth/**\n[Port: 8081]
+APIGateway - -> TrainDetails : /api/v1/search/**\n[Port: 8090]
+APIGateway - -> TrainReservation : /api/v1/orders/**\n[Port: 8091]
+
+UserService -.-> EurekaServer : Register/Discover
+TrainDetails -.-> EurekaServer : Register/Discover
+TrainReservation -.-> EurekaServer : Register/Discover
+PaymentGateway -.-> EurekaServer : Register/Discover
+
+TrainReservation - -> TrainDetails : Get Train Info\n[http://localhost:8090]
+TrainReservation - -> PaymentGateway : Process Payment\n[http://localhost:8083]
+PaymentGateway - -> Stripe : Process Transactions\n[Stripe API]
+
+UserService - -> UserDB : CRUD Operations
+TrainDetails - -> TrainDB : CRUD Operations
+TrainReservation - -> ReservationDB : CRUD Operations
+PaymentGateway - -> PaymentDB : CRUD Operations
+
+note right of APIGateway
+  **API Gateway Routes:**
+  - Port: 9001
+  - Context Path: /
+  - Routes to microservices
+end note
+
+note right of EurekaServer
+  **Service Discovery:**
+  - Eureka Server Port: 8761
+  - All services register
+  - Dynamic service lookup
+end note
+
+note bottom
+  **Technology Stack:**
+  ✓ Framework: Spring Boot 2.7.14
+  ✓ Java Version: 11
+  ✓ Cloud: Spring Cloud (Eureka, Gateway)
+  ✓ Database: MySQL 8.0+ (Per Service)
+  ✓ Authentication: JWT
+  ✓ Payment: Stripe Integration
+  ✓ Build Tool: Maven
+end note
+@enduml
+
+PlantUML version 1.2022.7(Mon Aug 22 17:01:30 UTC 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

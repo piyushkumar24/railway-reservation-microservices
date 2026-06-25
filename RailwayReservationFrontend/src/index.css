@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-rail-dark text-white font-inter antialiased;
+    background-image: 
+      radial-gradient(ellipse at 20% 50%, rgba(59, 130, 246, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(16, 185, 129, 0.05) 0%, transparent 50%);
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-rail-darker;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-rail-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary-600;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-rail-card/60 backdrop-blur-md border border-rail-border/50 rounded-2xl;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.05);
+  }
+
+  .glass-card-hover {
+    @apply glass-card transition-all duration-300;
+  }
+
+  .glass-card-hover:hover {
+    @apply border-primary-500/30;
+    box-shadow: 0 8px 40px rgba(59, 130, 246, 0.15), inset 0 1px 0 rgba(255,255,255,0.08);
+    transform: translateY(-2px);
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm
+      bg-gradient-to-r from-primary-600 to-primary-500 text-white
+      transition-all duration-300 hover:from-primary-500 hover:to-primary-400
+      focus:outline-none focus:ring-2 focus:ring-primary-500/50 focus:ring-offset-2 focus:ring-offset-rail-dark
+      disabled:opacity-50 disabled:cursor-not-allowed;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    box-shadow: 0 6px 25px rgba(59, 130, 246, 0.5);
+    transform: translateY(-1px);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm
+      border border-rail-border/80 text-gray-300 bg-white/5
+      transition-all duration-300 hover:border-primary-500/50 hover:text-white hover:bg-white/10
+      focus:outline-none focus:ring-2 focus:ring-primary-500/50 focus:ring-offset-2 focus:ring-offset-rail-dark;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm
+      bg-gradient-to-r from-red-600 to-red-500 text-white
+      transition-all duration-300 hover:from-red-500 hover:to-red-400
+      focus:outline-none focus:ring-2 focus:ring-red-500/50 focus:ring-offset-2 focus:ring-offset-rail-dark
+      disabled:opacity-50 disabled:cursor-not-allowed;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl bg-rail-darker border border-rail-border/60 text-white placeholder-gray-500
+      focus:outline-none focus:ring-2 focus:ring-primary-500/40 focus:border-primary-500/60
+      transition-all duration-300 text-sm;
+  }
+
+  .input-label {
+    @apply block text-sm font-medium text-gray-400 mb-1.5;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .badge-blue {
+    @apply badge bg-primary-500/15 text-primary-300 border border-primary-500/20;
+  }
+
+  .badge-green {
+    @apply badge bg-emerald-500/15 text-emerald-300 border border-emerald-500/20;
+  }
+
+  .badge-gold {
+    @apply badge bg-amber-500/15 text-amber-300 border border-amber-500/20;
+  }
+
+  .badge-yellow {
+    @apply badge bg-amber-500/15 text-amber-300 border border-amber-500/20;
+  }
+
+  .badge-red {
+    @apply badge bg-red-500/15 text-red-300 border border-red-500/20;
+  }
+
+  .badge-gray {
+    @apply badge bg-gray-500/15 text-gray-400 border border-gray-500/20;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold font-poppins;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-400 to-emerald-400 bg-clip-text text-transparent;
+  }
+
+  .nav-link {
+    @apply text-sm font-medium text-gray-400 hover:text-white transition-colors duration-200 px-2 py-1 rounded-lg hover:bg-white/5;
+  }
+
+  .nav-link-active {
+    @apply text-sm font-medium text-primary-400 bg-primary-500/10 px-2 py-1 rounded-lg border border-primary-500/20;
+  }
+
+  .divider {
+    @apply border-t border-rail-border/50;
+  }
+
+  .stat-card {
+    @apply glass-card p-6 flex flex-col gap-2;
+  }
+
+  .coming-soon-badge {
+    @apply badge bg-amber-500/15 text-amber-300 border border-amber-500/20 text-xs font-semibold tracking-wider uppercase;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+}
+
+/* --- Print Styles for Ticket --- */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    min-height: auto !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .ticket-print-container, .ticket-print-container * {
+    visibility: visible;
+  }
+
+  .ticket-print-container {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: none !important;
+    border: 2px solid #e5e7eb !important;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print\:block {
+    display: block !important;
+  }
+}
