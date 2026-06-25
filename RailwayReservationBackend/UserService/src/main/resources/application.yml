@@ -1,0 +1,68 @@
+spring:
+  application:
+    name:
+  datasource:
+    url:
+    username:
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto:
+    properties:
+      hibernate:
+        dialect:
+        format_sql:
+    show-sql:
+    open-in-view:
+  mail:
+    host:
+    port:
+    username:
+    password:
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+  rabbitmq:
+    host:
+    port:
+    username:
+    password:
+
+server:
+  port:
+  servlet:
+    context-path:
+
+jwt:
+  secret:
+  expiration:
+
+logging:
+  level:
+    root:
+    com.railway:
+
+# Eureka Client Configuration
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone:
+  instance:
+    hostname:
+
+# Actuator Configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
