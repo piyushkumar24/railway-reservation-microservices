@@ -24,6 +24,14 @@
 
 </div>
 
+### 🎥 Demo Video
+
+[![Watch the demo](https://drive.google.com/thumbnail?id=1s8msGJy8AHhQpzyPiuu9M0Gq1nlV7mDM&sz=w1000)](https://drive.google.com/file/d/1s8msGJy8AHhQpzyPiuu9M0Gq1nlV7mDM/view?usp=sharing)
+
+*Click the thumbnail above to watch the full project demo* ▶️
+
+</div>
+
 ---
 
 ## 📋 Table of Contents
